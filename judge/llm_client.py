@@ -57,7 +57,7 @@ class AnthropicLLMClient(LLMClient):
 
         Args:
             prompt: The prompt to send
-            temperature: Sampling temperature
+            temperature: Sampling temperature (ignored for claude-opus-4-7)
 
         Returns:
             The completion text
@@ -65,7 +65,6 @@ class AnthropicLLMClient(LLMClient):
         response = self.client.messages.create(
             model=self.model,
             messages=[{"role": "user", "content": prompt}],
-            temperature=temperature,
             max_tokens=1000,
         )
 

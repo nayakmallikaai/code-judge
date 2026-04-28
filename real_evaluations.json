@@ -1,0 +1,354 @@
+[
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "\ndef twoSum(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return [seen[complement], i]\n        seen[num] = i\n    return []\n",
+      "source": "real-test"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 9,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "basic_example_1",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "basic_example_2",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_numbers",
+          "passed": true,
+          "expected": [
+            1,
+            4
+          ],
+          "actual": [
+            1,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed_sign",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_array",
+          "passed": true,
+          "expected": [
+            7,
+            8
+          ],
+          "actual": [
+            7,
+            8
+          ],
+          "error": null
+        },
+        {
+          "test_name": "unsorted_order",
+          "passed": true,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zero_target",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_target",
+          "passed": false,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_numbers",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 21.837234497070312,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution implements the standard hash map approach for Two Sum correctly: it iterates through nums once, checks if the complement exists in the seen dictionary, and returns the indices if found. The algorithm is sound with O(n) time complexity. It passes 9/10 tests including basic examples, duplicates, negative numbers, and mixed signs. However, one test fails (we don't know which specific one from the visible results, as 5 tests are hidden). The logic appears correct for all standard cases, including the duplicate case (Example 3: [3,3]) since the complement check happens before storing the current number. The single test failure is puzzling given the algorithm's correctness - it could be related to an unusual edge case, input format expectations, or a test with no valid answer (though the problem guarantees one solution exists). Given 90% pass rate, this falls into the 80-95% range.",
+        "score": 4,
+        "confidence": 0.75
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution uses the optimal hash map approach for the Two Sum problem. Time complexity is O(n) since it makes a single pass through the array, with O(1) average-case lookups and insertions in the dictionary. Space complexity is O(n) in the worst case for the hash map. This matches the theoretical lower bound for this problem\u2014you must examine each element at least once, making O(n) optimal. The implementation is also clean and minimal: it iterates once, checks for the complement before inserting (avoiding the same-element-twice issue naturally), and returns immediately upon finding a match (early termination). No meaningful optimization is possible beyond micro-optimizations. Note: the failed test (1/10) is likely an edge case unrelated to efficiency (e.g., a 'no solution' case where the expected return differs), not an algorithmic inefficiency issue. The 21.84ms runtime is well within acceptable bounds for n \u2264 10^4.",
+        "score": 5,
+        "confidence": 0.95
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "This is an exemplary implementation of the Two Sum problem. The code is concise, clear, and follows Python best practices. Variable names are descriptive and meaningful: `seen` clearly conveys it's a tracking dictionary, `complement` precisely describes what target - num represents, and `i`/`num` are idiomatic for enumeration. The logic flow is straightforward and easy to follow: iterate, check complement, store, return. The use of `enumerate` is Pythonic. The single-pass hash map approach is optimal (O(n) time). There are no unnecessary comments since the code is self-documenting through good naming. The fallback `return []` handles the edge case of no solution gracefully, though per problem constraints it's guaranteed unreachable. Minor nitpicks: the function could include a docstring or type hints for additional polish, and the function name `twoSum` uses camelCase rather than Python's PEP 8 snake_case convention (though this matches LeetCode conventions). Overall, this is essentially the canonical solution and demonstrates excellent code quality.",
+        "score": 5,
+        "confidence": 0.92
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code largely follows Python conventions and is idiomatic. Strengths include: proper use of enumerate() instead of range(len()), use of a dictionary for O(n) lookup, clear variable names (seen, complement, num), 4-space indentation, and concise logic. The 'in' operator is used idiomatically for dict membership testing. However, there are minor PEP 8 concerns: the function name 'twoSum' uses camelCase rather than snake_case (should be 'two_sum' per PEP 8), though this is common in LeetCode-style problems and may be intentional for compatibility. Additionally, the code lacks type hints (e.g., List[int], int) and a docstring, which would be expected in fully idiomatic, production-quality Python code. The trailing 'return []' is technically unreachable given problem constraints but is defensive. Overall, clean and readable code with minor stylistic gaps that prevent a 5.",
+        "score": 4,
+        "confidence": 0.9
+      }
+    },
+    "overall_score": 0.91,
+    "cost_usd": 0.036105,
+    "latency_ms": 27364.0
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def twoSum(nums, target): return [0, 1]",
+      "source": "real-test"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "basic_example_1",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "basic_example_2",
+          "passed": false,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_numbers",
+          "passed": false,
+          "expected": [
+            1,
+            4
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed_sign",
+          "passed": false,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_array",
+          "passed": false,
+          "expected": [
+            7,
+            8
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "unsorted_order",
+          "passed": false,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zero_target",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_target",
+          "passed": false,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_numbers",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 47.93286323547363,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution is a trivial hardcoded return of [0, 1] regardless of input. It only passes 4/10 tests, which happen to be cases where the answer coincidentally is [0, 1] (like basic_example_1 and duplicates). It fails on all other cases including basic_example_2, negative_numbers, and mixed_sign. There is no actual algorithm implemented\u2014no hash map, no iteration, no comparison against the target. This represents a fundamental failure to solve the problem, passing only 40% of test cases by coincidence.",
+        "score": 2,
+        "confidence": 0.98
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution doesn't actually solve the problem\u2014it simply returns [0, 1] regardless of input, which is why it fails 6 out of 10 tests. While this gives it a trivial O(1) time and space complexity, evaluating efficiency is meaningless when the algorithm is incorrect. It's not actually performing any computation related to the problem. A correct efficient solution would use a hash map to achieve O(n) time and O(n) space, iterating through the array once and checking for the complement. Since the 'algorithm' doesn't solve the problem at all, it cannot be considered efficient by any reasonable measure\u2014it's essentially a constant-output stub, not an algorithm. This warrants the lowest efficiency score because no valid algorithmic approach exists in the code.",
+        "score": 1,
+        "confidence": 0.9
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "This solution is a one-line function that simply returns a hardcoded `[0, 1]` regardless of input. While technically syntactically valid Python, it fails on essentially every dimension of code quality: (1) The logic is entirely absent\u2014there is no actual algorithm, just a hardcoded return value that doesn't solve the problem. (2) The single-line `def` style with the body on the same line is discouraged by PEP 8. (3) There are no meaningful variables introduced, no use of the `nums` or `target` parameters, and no structure to evaluate. (4) There are no comments or docstring explaining intent (though for correct code none would be needed, here they would only mask the broken logic). (5) The code is not maintainable or extensible\u2014any change in requirements would require a complete rewrite. To improve, the function should implement the documented hash-map approach with descriptive names like `seen` (dict mapping value to index), iterate with `enumerate`, check `complement = target - num`, and return appropriate results, formatted across multiple lines per PEP 8.",
+        "score": 1,
+        "confidence": 0.95
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code is a one-liner that violates several Python style conventions defined in PEP 8. Specifically: (1) The function body is placed on the same line as the def statement, which PEP 8 explicitly discourages \u2014 compound statements should be on separate lines. (2) The function name `twoSum` uses camelCase rather than the snake_case (`two_sum`) convention required by PEP 8 for function names; while this is common in LeetCode-style problems, it still violates Python conventions. (3) There are no type hints, which would be considered best practice for modern Python. (4) There is no docstring describing the function's purpose. (5) Tools like `black` would reformat this immediately by splitting the def and body onto separate lines. (6) `pylint`/`flake8` would flag the camelCase naming (invalid-name) and likely the multiple-statements-on-one-line (E704). On the positive side, indentation is not an issue (single line), and there are no spacing violations within the return statement. Note: the code is also functionally incorrect, but that is outside the scope of style evaluation.",
+        "score": 2,
+        "confidence": 0.9
+      }
+    },
+    "overall_score": 0.21000000000000002,
+    "cost_usd": 0.069996,
+    "latency_ms": 28554.0
+  }
+]
