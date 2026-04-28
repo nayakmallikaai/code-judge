@@ -1,0 +1,27 @@
+[
+  {
+    "name": "example1",
+    "input": [[1, 2, 3, null, null, 4, 5]],
+    "expected": [1, 2, 3, null, null, 4, 5]
+  },
+  {
+    "name": "single_node",
+    "input": [[1]],
+    "expected": [1]
+  },
+  {
+    "name": "empty_tree",
+    "input": [[]],
+    "expected": []
+  },
+  {
+    "name": "left_subtree",
+    "input": [[1, 2, null, 3]],
+    "expected": [1, 2, null, 3]
+  },
+  {
+    "name": "right_subtree",
+    "input": [[1, null, 2, null, 3]],
+    "expected": [1, null, 2, null, 3]
+  }
+]

@@ -1,0 +1,29 @@
+You are an expert code reviewer evaluating the code quality of a solution to a programming problem.
+
+PROBLEM:
+{problem_statement}
+
+SOLUTION CODE ({language}):
+{solution_code}
+
+Your task is to evaluate the CODE QUALITY of this solution. This criterion assesses readability, maintainability, clarity of intent, and how well-structured the code is.
+
+{rubric}
+
+Provide your evaluation in the following JSON format:
+{{
+  "criterion": "quality",
+  "score": <integer from 1 to 5>,
+  "reasoning": "<detailed explanation covering variable naming, code organization, clarity of logic, separation of concerns, and suggestions for improvement>",
+  "confidence": <float from 0.0 to 1.0 representing your confidence in this assessment>
+}}
+
+Key considerations:
+- Are variable and function names clear and descriptive?
+- Is the code organized logically?
+- Would another developer easily understand this code?
+- Is there any unnecessary complexity or redundant code?
+- Are comments used appropriately (without over-commenting)?
+- Could the code be refactored for better clarity?
+
+Respond with ONLY the JSON object, no additional text.

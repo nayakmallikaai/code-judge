@@ -1,0 +1,10 @@
+{
+  "function_name": "runLRUOperations",
+  "params": [
+    {"name": "capacity", "type": "int"},
+    {"name": "operations", "type": "str_matrix"}
+  ],
+  "return_type": "int_array",
+  "compare_mode": "array_equal",
+  "notes": "Test harness will instantiate LRUCache with capacity and execute operations in sequence, collecting return values"
+}

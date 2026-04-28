@@ -1,0 +1,27 @@
+[
+  {
+    "name": "example1",
+    "input": ["hit", "cog", ["hot", "dot", "dog", "lot", "log", "cog"]],
+    "expected": 5
+  },
+  {
+    "name": "example2",
+    "input": ["hit", "cog", ["hot", "dot", "dog", "lot", "log"]],
+    "expected": 0
+  },
+  {
+    "name": "single_step",
+    "input": ["a", "c", ["b", "c"]],
+    "expected": 2
+  },
+  {
+    "name": "no_path",
+    "input": ["cold", "warm", ["cord", "card", "ward", "warm", "wars", "cars"]],
+    "expected": 0
+  },
+  {
+    "name": "direct_end",
+    "input": ["a", "b", ["b"]],
+    "expected": 2
+  }
+]

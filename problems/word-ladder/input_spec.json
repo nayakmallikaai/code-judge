@@ -1,0 +1,10 @@
+{
+  "function_name": "ladderLength",
+  "params": [
+    {"name": "beginWord", "type": "str"},
+    {"name": "endWord", "type": "str"},
+    {"name": "wordList", "type": "str_array"}
+  ],
+  "return_type": "int",
+  "compare_mode": "any_equal"
+}

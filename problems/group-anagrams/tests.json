@@ -1,0 +1,37 @@
+[
+  {
+    "name": "example1",
+    "input": [["eat", "tea", "tan", "ate", "nat", "bat"]],
+    "expected": [["ate", "eat", "tea"], ["nat", "tan"], ["bat"]]
+  },
+  {
+    "name": "example2",
+    "input": [[""]],
+    "expected": [[""]]
+  },
+  {
+    "name": "single_char",
+    "input": [["a"]],
+    "expected": [["a"]]
+  },
+  {
+    "name": "no_anagrams",
+    "input": [["abc", "def", "ghi"]],
+    "expected": [["abc"], ["def"], ["ghi"]]
+  },
+  {
+    "name": "all_anagrams",
+    "input": [["listen", "silent", "enlist"]],
+    "expected": [["listen", "silent", "enlist"]]
+  },
+  {
+    "name": "duplicates",
+    "input": [["ab", "ba", "ab", "ba"]],
+    "expected": [["ab", "ba", "ab", "ba"]]
+  },
+  {
+    "name": "mixed",
+    "input": [["a", "b", "ba", "ab", "c"]],
+    "expected": [["a"], ["b", "ab", "ba"], ["c"]]
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "function_name": "deserialize",
+  "params": [
+    {"name": "data", "type": "str"}
+  ],
+  "return_type": "binary_tree",
+  "compare_mode": "array_equal",
+  "notes": "Test harness will serialize input tree, pass serialized string to deserialize, and compare output tree with input"
+}

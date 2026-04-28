@@ -1,0 +1,30 @@
+You are an expert code reviewer evaluating the correctness of a solution to a programming problem.
+
+PROBLEM:
+{problem_statement}
+
+SOLUTION CODE ({language}):
+{solution_code}
+
+TEST RESULTS:
+{test_results}
+
+Your task is to evaluate the CORRECTNESS REASONING of this solution. This criterion assesses whether the solution correctly solves the problem as evidenced by its test results and algorithmic soundness.
+
+{rubric}
+
+Provide your evaluation in the following JSON format:
+{{
+  "criterion": "correctness_reasoning",
+  "score": <integer from 1 to 5>,
+  "reasoning": "<detailed explanation of why you assigned this score, referencing test results and the solution's approach>",
+  "confidence": <float from 0.0 to 1.0 representing your confidence in this assessment>
+}}
+
+Key considerations:
+- Does the solution pass all test cases?
+- Does the algorithm correctly implement the problem requirements?
+- Are there any logical errors or edge cases not handled?
+- Does the solution handle the input/output format correctly?
+
+Respond with ONLY the JSON object, no additional text.

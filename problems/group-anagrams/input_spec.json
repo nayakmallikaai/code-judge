@@ -1,0 +1,8 @@
+{
+  "function_name": "groupAnagrams",
+  "params": [
+    {"name": "strs", "type": "str_array"}
+  ],
+  "return_type": "str_matrix",
+  "compare_mode": "matrix_set_equal"
+}

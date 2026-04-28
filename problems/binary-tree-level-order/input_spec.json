@@ -1,0 +1,8 @@
+{
+  "function_name": "levelOrder",
+  "params": [
+    {"name": "root", "type": "binary_tree"}
+  ],
+  "return_type": "int_matrix",
+  "compare_mode": "array_equal"
+}

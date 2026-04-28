@@ -1,0 +1,15 @@
+{
+  "function_name": "twoSum",
+  "params": [
+    {
+      "name": "nums",
+      "type": "int_array"
+    },
+    {
+      "name": "target",
+      "type": "int"
+    }
+  ],
+  "return_type": "int_array",
+  "compare_mode": "array_equal"
+}

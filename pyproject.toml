@@ -1,0 +1,59 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "code-judge"
+version = "0.1.0"
+description = "Hybrid LLM-as-Judge evaluation system for code with Docker sandbox isolation"
+requires-python = ">=3.11"
+authors = [{name = "Your Name"}]
+dependencies = [
+    "pydantic>=2.0",
+    "pydantic-settings>=2.0",
+    "fastapi>=0.100",
+    "uvicorn>=0.20",
+    "streamlit>=1.30",
+    "docker>=6.0",
+    "anthropic>=0.7.0",
+    "httpx>=0.24",
+    "jinja2>=3.0",
+    "sqlalchemy>=2.0",
+    "pytest>=7.0",
+    "pytest-asyncio>=0.21",
+    "python-dotenv>=1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy==1.8.0",
+    "ruff==0.3.5",
+    "black==24.1.1",
+]
+
+[tool.setuptools]
+packages = ["app", "core", "execution", "judge", "evaluation", "tests"]
+
+[tool.setuptools.package-data]
+core = ["py.typed"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+select = ["E", "F", "W", "I"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.11"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = false
+strict_optional = true
+check_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+norecursedirs = ["core", "execution", "judge", "evaluation", "app"]

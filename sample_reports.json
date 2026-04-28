@@ -1,0 +1,4839 @@
+[
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 6,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 62,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 75,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1427.4535398779376,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.7156498116275509
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.914767667000294
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.8861394332801297
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.8453341042554002
+      }
+    },
+    "overall_score": 0.7500000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 1317.4898703654553
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 6,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 906.6121900632845,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.7285221844504789
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.9409915007315779
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.9026226187461739
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.9055812758073336
+      }
+    },
+    "overall_score": 0.45,
+    "cost_usd": 0.0005,
+    "latency_ms": 2990.898851485389
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "java",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 6,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 64,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 72,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1043.2394812871821,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.715365342027935
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.9147863830196454
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.8029862447591408
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.7491482361448288
+      }
+    },
+    "overall_score": 0.65,
+    "cost_usd": 0.0005,
+    "latency_ms": 4226.215115649704
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 22,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 41,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 52,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 62,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 72,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1075.744648831878,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 25% of tests",
+        "score": 1,
+        "confidence": 0.8321700493506212
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.6742262026717385
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.6532630356301156
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 4,
+        "confidence": 0.7464788111717071
+      }
+    },
+    "overall_score": 0.45,
+    "cost_usd": 0.0005,
+    "latency_ms": 3613.9894179529233
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 6,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1969.8627380199664,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.857846720541866
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.7175712234678033
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.6549329887645375
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 4,
+        "confidence": 0.6287816196134126
+      }
+    },
+    "overall_score": 0.7000000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 1228.2164022586226
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 25,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 43,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 64,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 71,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1638.9432575666667,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.25,
+    "cost_usd": 0.0,
+    "latency_ms": 1302.5591500551795
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 21,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 35,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 44,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 54,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 61,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 73,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 84,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1641.5795836159925,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 25% of tests",
+        "score": 1,
+        "confidence": 0.7841544802442927
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8107699700477375
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.7799244592205179
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.7255115771863961
+      }
+    },
+    "overall_score": 0.55,
+    "cost_usd": 0.0005,
+    "latency_ms": 2125.9179091813594
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 5,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 61,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1821.309683051231,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.727742057920423
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.8765714045111522
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.7050417774340376
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.7393322548305997
+      }
+    },
+    "overall_score": 0.65,
+    "cost_usd": 0.0005,
+    "latency_ms": 4762.49496565054
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 1,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 11,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 22,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 35,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 45,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 52,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 65,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 73,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 82,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 93,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 563.2644065546461,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.0,
+    "cost_usd": 0.0,
+    "latency_ms": 2703.1314080870475
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 4,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 15,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 21,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 35,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 45,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 61,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 75,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 85,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 325.0531873596377,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 0% of tests",
+        "score": 1,
+        "confidence": 0.7232983785729814
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.6037540246055836
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.7425593676503645
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.920924629332832
+      }
+    },
+    "overall_score": 0.45,
+    "cost_usd": 0.0005,
+    "latency_ms": 3890.895575427875
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "java",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 3,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 15,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 23,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 31,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 43,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 51,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 65,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 834.1812784148785,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 0% of tests",
+        "score": 1,
+        "confidence": 0.8517800782169537
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.9218156898763432
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.6690825244523569
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.8803922016011507
+      }
+    },
+    "overall_score": 0.30000000000000004,
+    "cost_usd": 0.0005,
+    "latency_ms": 2029.3372305370974
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 3,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 33,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 43,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 54,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 65,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 863.1043276317974,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.9064720225306941
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.6056686108373714
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.8931272630126721
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.8521082128767036
+      }
+    },
+    "overall_score": 0.39999999999999997,
+    "cost_usd": 0.0005,
+    "latency_ms": 4821.378690202136
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "java",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 9,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": true,
+          "expected": 70,
+          "actual": 70,
+          "error": null
+        },
+        {
+          "test_name": "test_8",
+          "passed": true,
+          "expected": 80,
+          "actual": 80,
+          "error": null
+        }
+      ],
+      "runtime_ms": 214.83632890167834,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.8013833204513282
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8075664021382539
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.6567749017614498
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.7654521996467314
+      }
+    },
+    "overall_score": 0.75,
+    "cost_usd": 0.0005,
+    "latency_ms": 3360.542769346234
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 1,
+      "tests_total": 5,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 13,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 23,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 31,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1483.6733785467131,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 25% of tests",
+        "score": 1,
+        "confidence": 0.8912027505639125
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.8932657229570389
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.7545633687410814
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.7127322090506653
+      }
+    },
+    "overall_score": 0.45,
+    "cost_usd": 0.0005,
+    "latency_ms": 1973.9461156017903
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 22,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 35,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 53,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 63,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 74,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 82,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 93,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 304.65079254551875,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 25% of tests",
+        "score": 1,
+        "confidence": 0.7218074040190017
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.6246122577894367
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.7014146444225231
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.8058012483472172
+      }
+    },
+    "overall_score": 0.5,
+    "cost_usd": 0.0005,
+    "latency_ms": 3008.435909662555
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "java",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 7,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        }
+      ],
+      "runtime_ms": 1270.701324638038,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.7422091133041496
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.6501204080250257
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.8364302684281755
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.9151833683631632
+      }
+    },
+    "overall_score": 0.7,
+    "cost_usd": 0.0005,
+    "latency_ms": 4231.60650860004
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 2,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 15,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 24,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 31,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 51,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 61,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 73,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1107.0727717891405,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 0% of tests",
+        "score": 1,
+        "confidence": 0.8828209882158131
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.7423289298707341
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.901368991481839
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.8553168427809253
+      }
+    },
+    "overall_score": 0.35000000000000003,
+    "cost_usd": 0.0005,
+    "latency_ms": 1255.6892754167502
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 1,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 13,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 25,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 52,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 62,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 520.5745384479079,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.25,
+    "cost_usd": 0.0,
+    "latency_ms": 2824.3232414092013
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 5,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 25,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1528.4119151024074,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.8275442051694866
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 5,
+        "confidence": 0.942970756940023
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.9435007683730479
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.8086159839271423
+      }
+    },
+    "overall_score": 0.7000000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 2639.4470244752215
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "java",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 3,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 33,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 44,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 65,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1950.2411615907558,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.5,
+    "cost_usd": 0.0,
+    "latency_ms": 2512.7861030071344
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 5,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 21,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 35,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 839.5559787756508,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.8850322424409645
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.6843144087454538
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.9494002352807362
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.6341944378804999
+      }
+    },
+    "overall_score": 0.7,
+    "cost_usd": 0.0005,
+    "latency_ms": 4479.8873377394175
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 53,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 62,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 71,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1406.6715318375334,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.9297208296757796
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.821425701152678
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.9404879378890534
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 4,
+        "confidence": 0.6922807627041111
+      }
+    },
+    "overall_score": 0.6000000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 4533.991810670147
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 6,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 62,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 74,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1292.0563522893035,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.75,
+    "cost_usd": 0.0,
+    "latency_ms": 897.6053951136147
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 6,
+      "tests_total": 6,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        }
+      ],
+      "runtime_ms": 1080.139567150759,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.9788506300387527
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.8409016496409492
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.7283139619796812
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 4,
+        "confidence": 0.8703776281030153
+      }
+    },
+    "overall_score": 0.9,
+    "cost_usd": 0.0005,
+    "latency_ms": 4416.039023054425
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 23,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 35,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 52,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 63,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 74,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 81,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 91,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 333.5904379652379,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 25% of tests",
+        "score": 1,
+        "confidence": 0.7976804955823416
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.9330714348003999
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.87654132135651
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.8288042032363954
+      }
+    },
+    "overall_score": 0.35,
+    "cost_usd": 0.0005,
+    "latency_ms": 3171.302241278234
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 8,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": true,
+          "expected": 70,
+          "actual": 70,
+          "error": null
+        }
+      ],
+      "runtime_ms": 987.3732472957955,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.7695830938076174
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8276121621101545
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.7324254094688774
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.6307809036296311
+      }
+    },
+    "overall_score": 0.55,
+    "cost_usd": 0.0005,
+    "latency_ms": 3947.147592130138
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 9,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": true,
+          "expected": 70,
+          "actual": 70,
+          "error": null
+        },
+        {
+          "test_name": "test_8",
+          "passed": true,
+          "expected": 80,
+          "actual": 80,
+          "error": null
+        }
+      ],
+      "runtime_ms": 1249.3202197895387,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.966510834537587
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8362332395748848
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.8664816944842288
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.7403169839261026
+      }
+    },
+    "overall_score": 0.7000000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 2519.930011205889
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 7,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        }
+      ],
+      "runtime_ms": 683.4045442210412,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.8577867572891303
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8343033349487028
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.9420899941532958
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.6217575346895413
+      }
+    },
+    "overall_score": 0.6500000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 2977.919072897261
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 10,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": true,
+          "expected": 70,
+          "actual": 70,
+          "error": null
+        },
+        {
+          "test_name": "test_8",
+          "passed": true,
+          "expected": 80,
+          "actual": 80,
+          "error": null
+        },
+        {
+          "test_name": "test_9",
+          "passed": true,
+          "expected": 90,
+          "actual": 90,
+          "error": null
+        }
+      ],
+      "runtime_ms": 1298.083278078702,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.9384715679749861
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.88217155332149
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.7072953614748936
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.6874985607434279
+      }
+    },
+    "overall_score": 0.6000000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 666.2719529410041
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "java",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 5,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 53,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 62,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 951.9080180710876,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.8156082698921272
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8555834057405054
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.8174669882799839
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.9388133619268517
+      }
+    },
+    "overall_score": 0.6500000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 2008.0162377961792
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 5,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 52,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 63,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 74,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 82,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 95,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 526.4047567416962,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.9068038587162472
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8281044951313359
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.9143028395786119
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 4,
+        "confidence": 0.7062882380710185
+      }
+    },
+    "overall_score": 0.55,
+    "cost_usd": 0.0005,
+    "latency_ms": 3581.481152273614
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 6,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 41,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 51,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1089.1801186435807,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.9043174333641688
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.6556547937747783
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.8985160014674919
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.9006624992161947
+      }
+    },
+    "overall_score": 0.7,
+    "cost_usd": 0.0005,
+    "latency_ms": 2224.623968975273
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 7,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 73,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 83,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 93,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 172.35923873681614,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.9206070085591597
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.8163482726395608
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.8368007310053042
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.8373340749217196
+      }
+    },
+    "overall_score": 0.65,
+    "cost_usd": 0.0005,
+    "latency_ms": 2437.917655782465
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 10,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": true,
+          "expected": 70,
+          "actual": 70,
+          "error": null
+        },
+        {
+          "test_name": "test_8",
+          "passed": true,
+          "expected": 80,
+          "actual": 80,
+          "error": null
+        },
+        {
+          "test_name": "test_9",
+          "passed": true,
+          "expected": 90,
+          "actual": 90,
+          "error": null
+        }
+      ],
+      "runtime_ms": 1632.927385603199,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.8415387954294207
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.8331493441247225
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.9144982763416112
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 2,
+        "confidence": 0.6874652434276265
+      }
+    },
+    "overall_score": 0.7500000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 3813.9266027945246
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 1,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 13,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 22,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 52,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 65,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1682.1091492386963,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.25,
+    "cost_usd": 0.0,
+    "latency_ms": 1021.9151789024587
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 10,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": true,
+          "expected": 70,
+          "actual": 70,
+          "error": null
+        },
+        {
+          "test_name": "test_8",
+          "passed": true,
+          "expected": 80,
+          "actual": 80,
+          "error": null
+        },
+        {
+          "test_name": "test_9",
+          "passed": true,
+          "expected": 90,
+          "actual": 90,
+          "error": null
+        }
+      ],
+      "runtime_ms": 1305.4373683639933,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.7277267616450654
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.6725934443720278
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.7993113365050649
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.6916944561976643
+      }
+    },
+    "overall_score": 0.75,
+    "cost_usd": 0.0005,
+    "latency_ms": 3070.534743271657
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "java",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 2,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 15,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 25,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 43,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 63,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 71,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 85,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 91,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 119.02107346747297,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 0% of tests",
+        "score": 1,
+        "confidence": 0.9270175855735568
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.7602864452135008
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.9415748290897112
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.8191022043840701
+      }
+    },
+    "overall_score": 0.5,
+    "cost_usd": 0.0005,
+    "latency_ms": 1018.447823652432
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 22,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 33,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 45,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 53,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 65,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 71,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 82,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1173.2511157633112,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 25% of tests",
+        "score": 1,
+        "confidence": 0.9629261507362428
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.6120812272463985
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.7314675434877818
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.9420576167971092
+      }
+    },
+    "overall_score": 0.55,
+    "cost_usd": 0.0005,
+    "latency_ms": 2341.382475327931
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 7,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        }
+      ],
+      "runtime_ms": 1105.7976177524504,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.9357010376188701
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 5,
+        "confidence": 0.895664834486215
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.6578791733540923
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.6260240378662932
+      }
+    },
+    "overall_score": 0.9000000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 678.8109190979966
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 3,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 15,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 23,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 45,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 51,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 64,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1830.2149517235036,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 0% of tests",
+        "score": 1,
+        "confidence": 0.7678539277158095
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.7746735366971383
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.7255295805222359
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.7154493440451496
+      }
+    },
+    "overall_score": 0.25,
+    "cost_usd": 0.0005,
+    "latency_ms": 2504.3417966347174
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 5,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 5,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 14,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 23,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 32,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 43,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1944.7984865561455,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 0% of tests",
+        "score": 1,
+        "confidence": 0.7758415001084124
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.6947177263854977
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.8545007416332056
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.9283278545505795
+      }
+    },
+    "overall_score": 0.45000000000000007,
+    "cost_usd": 0.0005,
+    "latency_ms": 4222.428490601522
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "java",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 5,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 21,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 323.91478466471943,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.7193043992714079
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.8855295035905064
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.7461797799039774
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.8952316880265856
+      }
+    },
+    "overall_score": 0.6500000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 1034.3102535399453
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 1,
+      "tests_total": 5,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 13,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 24,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 31,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 45,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 600.3790793808438,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 25% of tests",
+        "score": 1,
+        "confidence": 0.8800512450905568
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.8323594710339768
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.7478215982477328
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.8916329726937351
+      }
+    },
+    "overall_score": 0.55,
+    "cost_usd": 0.0005,
+    "latency_ms": 2070.3704209691196
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 5,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 55,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 64,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 73,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 84,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 93,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 104.08415440785633,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.7250173912616183
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 4,
+        "confidence": 0.9311748737197265
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.6951301122593438
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 4,
+        "confidence": 0.7873316197480441
+      }
+    },
+    "overall_score": 0.65,
+    "cost_usd": 0.0005,
+    "latency_ms": 3126.4282767531768
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 6,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 54,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1164.3372158489792,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.75,
+    "cost_usd": 0.0,
+    "latency_ms": 4829.457212113176
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def solution():\n    pass  # leetcode submission",
+      "source": "leetcode"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 2,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 23,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 31,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 43,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 54,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 61,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 71,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 82,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1116.0430755784316,
+      "stderr": null
+    },
+    "judge": null,
+    "overall_score": 0.25,
+    "cost_usd": 0.0,
+    "latency_ms": 3189.5050049074985
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 0,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": false,
+          "expected": 0,
+          "actual": 1,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_1",
+          "passed": false,
+          "expected": 10,
+          "actual": 15,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_2",
+          "passed": false,
+          "expected": 20,
+          "actual": 21,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_3",
+          "passed": false,
+          "expected": 30,
+          "actual": 34,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 42,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 51,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 64,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 71,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 85,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 794.976243060105,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 0% of tests",
+        "score": 1,
+        "confidence": 0.8459995823704598
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 5,
+        "confidence": 0.8476583486669811
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 3,
+        "confidence": 0.9279405104797879
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 4,
+        "confidence": 0.8685326008864372
+      }
+    },
+    "overall_score": 0.45000000000000007,
+    "cost_usd": 0.0005,
+    "latency_ms": 4250.051638090419
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "java",
+      "code": "def solution():\n    pass  # claude submission",
+      "source": "claude"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 8,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": true,
+          "expected": 70,
+          "actual": 70,
+          "error": null
+        }
+      ],
+      "runtime_ms": 992.4742920777618,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 100% of tests",
+        "score": 5,
+        "confidence": 0.9099131694235078
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 3,
+        "confidence": 0.6322852055805278
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 5,
+        "confidence": 0.9199550949729312
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 3,
+        "confidence": 0.6812264973603843
+      }
+    },
+    "overall_score": 0.7999999999999999,
+    "cost_usd": 0.0005,
+    "latency_ms": 4282.536252043669
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # student submission",
+      "source": "student"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 9,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": false,
+          "expected": 40,
+          "actual": 44,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_5",
+          "passed": false,
+          "expected": 50,
+          "actual": 54,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_6",
+          "passed": false,
+          "expected": 60,
+          "actual": 63,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 74,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 83,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1574.5650596339385,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 50% of tests",
+        "score": 2,
+        "confidence": 0.8531662720617358
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 2,
+        "confidence": 0.6968496602989459
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 4,
+        "confidence": 0.8190483101342441
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.8702118878426202
+      }
+    },
+    "overall_score": 0.6000000000000001,
+    "cost_usd": 0.0005,
+    "latency_ms": 3949.9789015077454
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "java",
+      "code": "def solution():\n    pass  # gpt-4o submission",
+      "source": "gpt-4o"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 7,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "test_0",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "test_1",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "test_2",
+          "passed": true,
+          "expected": 20,
+          "actual": 20,
+          "error": null
+        },
+        {
+          "test_name": "test_3",
+          "passed": true,
+          "expected": 30,
+          "actual": 30,
+          "error": null
+        },
+        {
+          "test_name": "test_4",
+          "passed": true,
+          "expected": 40,
+          "actual": 40,
+          "error": null
+        },
+        {
+          "test_name": "test_5",
+          "passed": true,
+          "expected": 50,
+          "actual": 50,
+          "error": null
+        },
+        {
+          "test_name": "test_6",
+          "passed": true,
+          "expected": 60,
+          "actual": 60,
+          "error": null
+        },
+        {
+          "test_name": "test_7",
+          "passed": false,
+          "expected": 70,
+          "actual": 72,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_8",
+          "passed": false,
+          "expected": 80,
+          "actual": 85,
+          "error": "Wrong answer"
+        },
+        {
+          "test_name": "test_9",
+          "passed": false,
+          "expected": 90,
+          "actual": 95,
+          "error": "Wrong answer"
+        }
+      ],
+      "runtime_ms": 1940.907531121016,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "Code passes 75% of tests",
+        "score": 3,
+        "confidence": 0.8071590014707559
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "Algorithm complexity is reasonable",
+        "score": 5,
+        "confidence": 0.6323806811007595
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "Code organization could be improved",
+        "score": 2,
+        "confidence": 0.935360134914208
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "Follows language conventions",
+        "score": 5,
+        "confidence": 0.7862322941200341
+      }
+    },
+    "overall_score": 0.75,
+    "cost_usd": 0.0005,
+    "latency_ms": 4813.259491985486
+  }
+]

@@ -1,0 +1,6 @@
+{
+  "function_name": "lengthOfLongestSubstring",
+  "params": [{"name": "s", "type": "str"}],
+  "return_type": "int",
+  "compare_mode": "any_equal"
+}

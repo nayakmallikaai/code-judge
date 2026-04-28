@@ -1,0 +1,50 @@
+[
+  {
+    "name": "example_1",
+    "input": {"s": "A man, a plan, a canal: Panama"},
+    "expected": true,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "example_2",
+    "input": {"s": "race a car"},
+    "expected": false,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "example_3",
+    "input": {"s": " "},
+    "expected": true,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "single_char",
+    "input": {"s": "a"},
+    "expected": true,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "with_numbers",
+    "input": {"s": "0P"},
+    "expected": false,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "numbers_palindrome",
+    "input": {"s": "1a2b2a1"},
+    "expected": true,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "special_chars_only",
+    "input": {"s": ".,"},
+    "expected": true,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "long_palindrome",
+    "input": {"s": "The quick brown fox jumps over the lazy dog! Did godzilla eat the lazy fox?"},
+    "expected": false,
+    "timeout_ms": 5000
+  }
+]

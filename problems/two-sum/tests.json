@@ -1,0 +1,92 @@
+[
+  {
+    "name": "basic_example_1",
+    "input": {
+      "nums": [2, 7, 11, 15],
+      "target": 9
+    },
+    "expected": [0, 1],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "basic_example_2",
+    "input": {
+      "nums": [3, 2, 4],
+      "target": 6
+    },
+    "expected": [1, 2],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "duplicates",
+    "input": {
+      "nums": [3, 3],
+      "target": 6
+    },
+    "expected": [0, 1],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "negative_numbers",
+    "input": {
+      "nums": [-1, -2, -3, 5, 10],
+      "target": 8
+    },
+    "expected": [1, 4],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "mixed_sign",
+    "input": {
+      "nums": [1000000, 1, -1],
+      "target": 0
+    },
+    "expected": [1, 2],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "large_array",
+    "input": {
+      "nums": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+      "target": 17
+    },
+    "expected": [7, 8],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "unsorted_order",
+    "input": {
+      "nums": [15, 11, 7, 2],
+      "target": 9
+    },
+    "expected": [2, 3],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "zero_target",
+    "input": {
+      "nums": [0, 0, 3, 4],
+      "target": 0
+    },
+    "expected": [0, 1],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "negative_target",
+    "input": {
+      "nums": [-10, -5, 0, 5, 10],
+      "target": -5
+    },
+    "expected": [0, 3],
+    "timeout_ms": 5000
+  },
+  {
+    "name": "large_numbers",
+    "input": {
+      "nums": [1000000000, -1000000000, 5],
+      "target": 0
+    },
+    "expected": [0, 1],
+    "timeout_ms": 5000
+  }
+]

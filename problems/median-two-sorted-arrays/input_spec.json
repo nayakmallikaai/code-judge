@@ -1,0 +1,9 @@
+{
+  "function_name": "findMedianSortedArrays",
+  "params": [
+    {"name": "nums1", "type": "int_array"},
+    {"name": "nums2", "type": "int_array"}
+  ],
+  "return_type": "float",
+  "compare_mode": "float_epsilon"
+}

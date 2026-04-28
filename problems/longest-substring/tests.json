@@ -1,0 +1,44 @@
+[
+  {
+    "name": "example_1",
+    "input": {"s": "abcabcbb"},
+    "expected": 3,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "example_2",
+    "input": {"s": "bbbbb"},
+    "expected": 1,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "example_3",
+    "input": {"s": "pwwkew"},
+    "expected": 3,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "empty_string",
+    "input": {"s": ""},
+    "expected": 0,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "single_char",
+    "input": {"s": "a"},
+    "expected": 1,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "all_unique",
+    "input": {"s": "abcdefghij"},
+    "expected": 10,
+    "timeout_ms": 5000
+  },
+  {
+    "name": "with_space",
+    "input": {"s": "au"},
+    "expected": 2,
+    "timeout_ms": 5000
+  }
+]

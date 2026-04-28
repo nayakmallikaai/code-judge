@@ -1,0 +1,8 @@
+{
+  "function_name": "reverseList",
+  "params": [
+    {"name": "head", "type": "linked_list"}
+  ],
+  "return_type": "linked_list",
+  "compare_mode": "array_equal"
+}

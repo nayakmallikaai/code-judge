@@ -1,0 +1,11 @@
+{
+  "function_name": "isPalindrome",
+  "params": [
+    {
+      "name": "s",
+      "type": "str"
+    }
+  ],
+  "return_type": "bool",
+  "compare_mode": "any_equal"
+}

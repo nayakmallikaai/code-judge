@@ -1,0 +1,32 @@
+[
+  {
+    "name": "example1",
+    "input": [[1, 2, 3, 4, 5]],
+    "expected": [5, 4, 3, 2, 1]
+  },
+  {
+    "name": "example2",
+    "input": [[1, 2]],
+    "expected": [2, 1]
+  },
+  {
+    "name": "empty_list",
+    "input": [[]],
+    "expected": []
+  },
+  {
+    "name": "single_node",
+    "input": [[1]],
+    "expected": [1]
+  },
+  {
+    "name": "large_list",
+    "input": [[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]],
+    "expected": [10, 9, 8, 7, 6, 5, 4, 3, 2, 1]
+  },
+  {
+    "name": "negative_numbers",
+    "input": [[-1, -2, -3, 0, 1]],
+    "expected": [1, 0, -3, -2, -1]
+  }
+]
