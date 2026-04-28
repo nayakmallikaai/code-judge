@@ -244,19 +244,19 @@
             <div class="stats-grid">
                 <div class="stat-card">
                     <div class="stat-label">Total Evaluations</div>
-                    <div class="stat-value">50</div>
+                    <div class="stat-value">100</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">Avg Overall Score</div>
-                    <div class="stat-value">0.56</div>
+                    <div class="stat-value">0.59</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">Pass Rate</div>
-                    <div class="stat-value">22%</div>
+                    <div class="stat-value">16%</div>
                 </div>
                 <div class="stat-card">
                     <div class="stat-label">With Judge</div>
-                    <div class="stat-value">42/50</div>
+                    <div class="stat-value">72/100</div>
                 </div>
             </div>
         </header>
@@ -313,23 +313,23 @@
                     </tr>
                     <tr>
                         <td>100% Passed</td>
-                        <td>11</td>
-                        <td>22.0%</td>
+                        <td>16</td>
+                        <td>16.0%</td>
                     </tr>
                     <tr>
                         <td>50-99% Passed</td>
-                        <td>14</td>
-                        <td>28.0%</td>
+                        <td>37</td>
+                        <td>37.0%</td>
                     </tr>
                     <tr>
                         <td>1-49% Passed</td>
-                        <td>17</td>
-                        <td>34.0%</td>
+                        <td>32</td>
+                        <td>32.0%</td>
                     </tr>
                     <tr>
                         <td>0% Passed</td>
-                        <td>8</td>
-                        <td>16.0%</td>
+                        <td>15</td>
+                        <td>15.0%</td>
                     </tr>
                 </table>
             </div>
@@ -351,8 +351,8 @@
                     </tr>
                     <tr><td>100%</td><td>5.00/5</td></tr>
 <tr><td>75-99%</td><td>3.00/5</td></tr>
-<tr><td>50-74%</td><td>2.70/5</td></tr>
-<tr><td>1-49%</td><td>1.42/5</td></tr>
+<tr><td>50-74%</td><td>2.64/5</td></tr>
+<tr><td>1-49%</td><td>1.38/5</td></tr>
 <tr><td>0%</td><td>1.00/5</td></tr>
                 </table>
                 <div class="metric">
@@ -403,8 +403,8 @@
                         <th>Avg Score</th>
                         <th>Pass Rate</th>
                     </tr>
-                    <tr><td>Python</td><td>25</td><td>0.56</td><td>47.2%</td></tr>
-<tr><td>Java</td><td>25</td><td>0.56</td><td>52.8%</td></tr>
+                    <tr><td>Python</td><td>59</td><td>0.58</td><td>45.5%</td></tr>
+<tr><td>Java</td><td>41</td><td>0.60</td><td>50.9%</td></tr>
                 </table>
                 <div class="insight">
                     → Language patterns may indicate differences in submission quality or judge criteria interpretation.
@@ -425,27 +425,27 @@
                     </tr>
                     <tr>
                         <td>Correctness</td>
-                        <td>42</td>
-                        <td>2.67/5</td>
-                        <td>1.59</td>
+                        <td>72</td>
+                        <td>2.28/5</td>
+                        <td>1.39</td>
                     </tr>
                     <tr>
                         <td>Efficiency</td>
-                        <td>42</td>
-                        <td>3.17/5</td>
-                        <td>1.01</td>
+                        <td>72</td>
+                        <td>3.75/5</td>
+                        <td>1.14</td>
                     </tr>
                     <tr>
                         <td>Quality</td>
-                        <td>42</td>
-                        <td>3.60/5</td>
-                        <td>1.13</td>
+                        <td>72</td>
+                        <td>3.57/5</td>
+                        <td>1.14</td>
                     </tr>
                     <tr>
                         <td>Style</td>
-                        <td>42</td>
-                        <td>3.67/5</td>
-                        <td>1.18</td>
+                        <td>72</td>
+                        <td>3.56/5</td>
+                        <td>1.16</td>
                     </tr>
                 </table>
                 <div class="insight">
@@ -456,7 +456,7 @@
             <div class="finding">
                 <h3>5. Cost & Latency Breakdown</h3>
                 <p>
-                    System performance metrics across 50 evaluations:
+                    System performance metrics across 100 evaluations:
                 </p>
                 <table>
                     <tr>
@@ -465,15 +465,15 @@
                     </tr>
                     <tr>
                         <td>Avg Latency per Evaluation</td>
-                        <td>2898ms</td>
+                        <td>2298ms</td>
                     </tr>
                     <tr>
                         <td>Total Cost (API Calls)</td>
-                        <td>$0.0210</td>
+                        <td>$0.0360</td>
                     </tr>
                     <tr>
                         <td>Reports with Judge Scores</td>
-                        <td>42/50</td>
+                        <td>72/100</td>
                     </tr>
                     <tr>
                         <td>Cost per Judgment</td>
@@ -486,7 +486,7 @@
             </div>
 
             <div class="warning">
-                <strong>⚠️ Limitations:</strong> This dashboard is based on 50 sample
+                <strong>⚠️ Limitations:</strong> This dashboard is based on 100 sample
                 evaluations. For robust findings, recommend 100+ submissions per problem across
                 multiple sources.
             </div>
@@ -506,7 +506,7 @@
                 labels: ['0-0.2', '0.2-0.4', '0.4-0.6', '0.6-0.8', '0.8-1.0'],
                 datasets: [{
                     label: 'Overall Scores',
-                    data: [0.7500000000000001, 0.45, 0.65, 0.45, 0.7000000000000001, 0.25, 0.55, 0.65, 0.0, 0.45, 0.30000000000000004, 0.39999999999999997, 0.75, 0.45, 0.5, 0.7, 0.35000000000000003, 0.25, 0.7000000000000001, 0.5, 0.7, 0.6000000000000001, 0.75, 0.9, 0.35, 0.55, 0.7000000000000001, 0.6500000000000001, 0.6000000000000001, 0.6500000000000001, 0.55, 0.7, 0.65, 0.7500000000000001, 0.25, 0.75, 0.5, 0.55, 0.9000000000000001, 0.25, 0.45000000000000007, 0.6500000000000001, 0.55, 0.65, 0.75, 0.25, 0.45000000000000007, 0.7999999999999999, 0.6000000000000001, 0.75],
+                    data: [0.75, 0.75, 0.75, 0.5, 0.45000000000000007, 0.55, 0.3, 0.35000000000000003, 0.8500000000000001, 0.85, 0.0, 0.5, 0.55, 0.75, 0.45, 0.25, 0.75, 0.65, 1.0, 0.55, 0.5000000000000001, 0.65, 1.0, 0.25, 0.5, 0.6000000000000001, 0.6500000000000001, 0.85, 0.8500000000000001, 0.8, 0.39999999999999997, 0.75, 0.44999999999999996, 0.6000000000000001, 0.4, 0.5, 0.35, 0.8500000000000001, 0.6, 0.8, 0.4, 0.7000000000000002, 0.5, 0.75, 0.75, 0.35000000000000003, 0.65, 0.7, 0.5, 0.4, 0.55, 0.45000000000000007, 0.5000000000000001, 0.55, 0.8, 0.6, 1.0, 0.7, 0.65, 0.8000000000000002, 0.7000000000000001, 0.75, 0.75, 0.5500000000000002, 0.9000000000000001, 0.65, 0.7000000000000001, 1.0, 0.25, 0.5, 0.35000000000000003, 0.55, 0.8500000000000001, 0.5, 0.4, 0.35, 0.0, 1.0, 0.75, 0.45000000000000007, 0.30000000000000004, 0.30000000000000004, 0.5, 0.0, 0.65, 0.75, 0.5, 0.8500000000000001, 0.65, 0.45, 0.75, 0.7000000000000001, 0.4, 0.75, 0.4, 0.55, 0.7000000000000001, 0.25, 0.45, 0.9000000000000001],
                     backgroundColor: 'rgba(102, 126, 234, 0.5)',
                     borderColor: 'rgba(102, 126, 234, 1)',
                     borderWidth: 2
@@ -528,7 +528,7 @@
                 labels: ["python", "java"],
                 datasets: [{
                     label: 'Avg Score',
-                    data: [0.5640000000000001, 0.556],
+                    data: [0.5805084745762712, 0.6024390243902439],
                     backgroundColor: ['rgba(102, 126, 234, 0.5)', 'rgba(118, 75, 162, 0.5)'],
                     borderColor: ['rgba(102, 126, 234, 1)', 'rgba(118, 75, 162, 1)'],
                     borderWidth: 2
@@ -545,10 +545,10 @@
         new Chart(document.getElementById('sourceChart'), {
             type: 'doughnut',
             data: {
-                labels: ["claude", "gpt-4o", "student", "leetcode"],
+                labels: ["claude", "student", "leetcode", "gpt-4o"],
                 datasets: [{
                     label: 'Count',
-                    data: [17, 13, 11, 9],
+                    data: [26, 27, 23, 24],
                     backgroundColor: [
                         'rgba(102, 126, 234, 0.7)',
                         'rgba(118, 75, 162, 0.7)',
@@ -567,7 +567,7 @@
                 labels: ['Correctness', 'Efficiency', 'Quality', 'Style'],
                 datasets: [{
                     label: 'Avg Score (out of 5)',
-                    data: [2.6666666666666665, 3.1666666666666665, 3.5952380952380953, 3.6666666666666665],
+                    data: [2.2777777777777777, 3.75, 3.5694444444444446, 3.5555555555555554],
                     backgroundColor: 'rgba(102, 126, 234, 0.2)',
                     borderColor: 'rgba(102, 126, 234, 1)',
                     borderWidth: 2
@@ -586,7 +586,7 @@
             data: {
                 labels: ["failed", "passed"],
                 datasets: [{
-                    data: [39, 11],
+                    data: [84, 16],
                     backgroundColor: [
                         'rgba(76, 175, 80, 0.7)',
                         'rgba(244, 67, 54, 0.7)',

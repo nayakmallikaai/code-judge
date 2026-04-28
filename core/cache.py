@@ -3,7 +3,7 @@
 import hashlib
 import json
 import sqlite3
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 
 from core.models import EvaluationReport, Submission
@@ -86,7 +86,7 @@ class ResultCache:
         try:
             with sqlite3.connect(self.db_path) as conn:
                 report_json = report.model_dump_json()
-                now = datetime.utcnow().isoformat()
+                now = datetime.now(timezone.utc).isoformat()
 
                 conn.execute(
                     "INSERT OR REPLACE INTO results (key, report_json, created_at) VALUES (?, ?, ?)",

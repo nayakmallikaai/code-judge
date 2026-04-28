@@ -34,7 +34,7 @@ class TestRealEvaluationEndToEnd:
     @pytest.fixture
     def orchestrator(self, config: Config, cache: ResultCache) -> Orchestrator:
         """Create orchestrator with real components."""
-        sandbox = Sandbox(config)
+        sandbox = Sandbox()
         llm_client = AnthropicLLMClient(config.anthropic_api_key)
         judge = Judge(llm_client, Path("judge/prompts"))
         analyzer = StaticAnalyzer()
@@ -216,7 +216,7 @@ class TestBatchEvaluation:
         from judge.judge import Judge
         from judge.llm_client import AnthropicLLMClient
 
-        sandbox = Sandbox(config)
+        sandbox = Sandbox()
         llm_client = AnthropicLLMClient(config.anthropic_api_key)
         judge = Judge(llm_client, Path("judge/prompts"))
         analyzer = StaticAnalyzer()
