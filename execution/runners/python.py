@@ -133,8 +133,8 @@ import sys
 # User solution
 {code}
 
-# Test execution
-test_data = {test_json}
+# Test execution (parse JSON at runtime to handle true/false/null correctly)
+test_data = json.loads({test_json!r})
 results = []
 
 for test in test_data:

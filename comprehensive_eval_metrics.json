@@ -1,0 +1,58 @@
+{
+  "timestamp": "2026-04-28 13:27:21",
+  "total_evaluations": 16,
+  "judge_test_correlation": 0.8474630781889713,
+  "criterion_variance": {
+    "correctness_reasoning": 1.47,
+    "efficiency": 1.52,
+    "quality": 1.24,
+    "style": 0.62
+  },
+  "latency": {
+    "mean_ms": 19887.66,
+    "p95_ms": 24181.88,
+    "min_ms": 16265.49,
+    "max_ms": 24181.88
+  },
+  "cost": {
+    "total_usd": 1.340118,
+    "per_eval_usd": 0.083757
+  },
+  "by_source": {
+    "student_optimal": {
+      "count": 4,
+      "avg_score": 0.824,
+      "pass_rate": 0.904
+    },
+    "student_brute_force": {
+      "count": 2,
+      "avg_score": 0.58,
+      "pass_rate": 0.95
+    },
+    "student_incorrect": {
+      "count": 4,
+      "avg_score": 0.422,
+      "pass_rate": 0.493
+    },
+    "student_incomplete": {
+      "count": 1,
+      "avg_score": 0.86,
+      "pass_rate": 0.9
+    },
+    "student_inefficient": {
+      "count": 1,
+      "avg_score": 0.51,
+      "pass_rate": 0.9
+    },
+    "student_two_pointer": {
+      "count": 3,
+      "avg_score": 0.795,
+      "pass_rate": 0.905
+    },
+    "student_case_bug": {
+      "count": 1,
+      "avg_score": 0.65,
+      "pass_rate": 0.875
+    }
+  }
+}

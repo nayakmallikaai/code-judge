@@ -15,7 +15,6 @@ class Judge:
     """Multi-criterion code evaluator using LLM."""
 
     CRITERIA = ["correctness_reasoning", "efficiency", "quality", "style"]
-    MAX_RETRIES = 2
 
     def __init__(self, llm_client: LLMClient, prompts_dir: Path = Path("judge/prompts")):
         """
@@ -97,7 +96,7 @@ class Judge:
         constraints: str,
     ) -> JudgeScore | None:
         """
-        Evaluate a single criterion.
+        Evaluate a single criterion (fail fast, no retries).
 
         Args:
             criterion: Criterion name
@@ -109,60 +108,41 @@ class Judge:
         Returns:
             JudgeScore or None if evaluation failed
         """
-        prompt = self._build_prompt(
-            criterion, submission, execution, problem_statement, constraints
-        )
+        try:
+            prompt = self._build_prompt(
+                criterion, submission, execution, problem_statement, constraints
+            )
+            response = self.llm_client.complete(prompt, temperature=0.3)
 
-        # Retry logic for JSON parsing
-        for attempt in range(self.MAX_RETRIES + 1):
-            try:
-                response = self.llm_client.complete(prompt, temperature=0.3)
+            # Strip markdown code fences if present (Haiku wraps JSON in ```json...```)
+            cleaned = response.strip()
+            if cleaned.startswith("```"):
+                cleaned = cleaned.split("\n", 1)[1] if "\n" in cleaned else cleaned[3:]
+                if cleaned.endswith("```"):
+                    cleaned = cleaned[:-3].rstrip()
 
-                # Parse JSON response
-                score_data = json.loads(response)
+            # Parse JSON response
+            score_data = json.loads(cleaned)
 
-                # Validate structure
-                if not all(
-                    k in score_data for k in ["criterion", "score", "reasoning", "confidence"]
-                ):
-                    raise ValueError(f"Missing required fields in response: {score_data}")
+            # Validate structure
+            if not all(
+                k in score_data for k in ["criterion", "score", "reasoning", "confidence"]
+            ):
+                raise ValueError(f"Missing required fields in response: {score_data}")
 
-                # Validate score range
-                if not 1 <= score_data["score"] <= 5:
-                    raise ValueError(f"Score out of range: {score_data['score']}")
+            # Validate score range
+            if not 1 <= score_data["score"] <= 5:
+                raise ValueError(f"Score out of range: {score_data['score']}")
 
-                # Validate confidence range
-                if not 0.0 <= score_data["confidence"] <= 1.0:
-                    raise ValueError(f"Confidence out of range: {score_data['confidence']}")
+            # Validate confidence range
+            if not 0.0 <= score_data["confidence"] <= 1.0:
+                raise ValueError(f"Confidence out of range: {score_data['confidence']}")
 
-                return JudgeScore(**score_data)
+            return JudgeScore(**score_data)
 
-            except json.JSONDecodeError as e:
-                if attempt < self.MAX_RETRIES:
-                    # Retry with correction instruction
-                    retry_prompt = (
-                        prompt
-                        + f"\n\nYour previous response was not valid JSON: {str(e)}.\n"
-                        + "Please correct it and respond with ONLY valid JSON."
-                    )
-                    prompt = retry_prompt
-                else:
-                    print(f"Failed to parse JSON for {criterion} after {self.MAX_RETRIES} retries")
-                    return None
-
-            except (ValueError, TypeError) as e:
-                if attempt < self.MAX_RETRIES:
-                    retry_prompt = (
-                        prompt
-                        + f"\n\nYour previous response had validation errors: {str(e)}.\n"
-                        + "Please respond with valid JSON following the exact format specified."
-                    )
-                    prompt = retry_prompt
-                else:
-                    print(f"Invalid response structure for {criterion}: {e}")
-                    return None
-
-        return None
+        except Exception as e:
+            print(f"Error evaluating {criterion}: {e}")
+            return None
 
     def _build_prompt(
         self,

@@ -3,15 +3,18 @@
 from pathlib import Path
 from typing import Literal
 
+from pydantic import ConfigDict
 from pydantic_settings import BaseSettings
 
 
 class Config(BaseSettings):
     """Application configuration loaded from environment variables and .env file."""
 
+    model_config = ConfigDict(env_file=".env", case_sensitive=False, extra="ignore")
+
     # LLM Configuration
     anthropic_api_key: str
-    llm_model: str = "claude-opus-4-7"
+    llm_model: str = "claude-haiku-4-5-20251001"
     llm_provider: Literal["anthropic"] = "anthropic"
 
     # Sandbox Configuration
@@ -32,10 +35,6 @@ class Config(BaseSettings):
     # Execution Configuration
     docker_remove_after_run: bool = True
     sandbox_read_only: bool = True
-
-    class Config:
-        env_file = ".env"
-        case_sensitive = False
 
     def __init__(self, **data):
         super().__init__(**data)

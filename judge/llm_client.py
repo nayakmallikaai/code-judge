@@ -33,13 +33,13 @@ class LLMClient(ABC):
 class AnthropicLLMClient(LLMClient):
     """Anthropic Claude API client for code evaluation."""
 
-    def __init__(self, api_key: str, model: str = "claude-opus-4-7"):
+    def __init__(self, api_key: str, model: str = "claude-haiku-4-5-20251001"):
         """
         Initialize Anthropic client.
 
         Args:
             api_key: Anthropic API key
-            model: Model to use (default: claude-opus-4-7)
+            model: Model to use (default: claude-haiku-4-5-20251001)
         """
         self.client = Anthropic(api_key=api_key)
         self.model = model
@@ -47,9 +47,9 @@ class AnthropicLLMClient(LLMClient):
         self.total_output_tokens = 0
 
         # Pricing per token (as of 2026-04)
-        # claude-opus-4-7: $3/1M input, $15/1M output
-        self.input_cost_per_token = 0.000003
-        self.output_cost_per_token = 0.000015
+        # claude-haiku-4-5: $0.8/1M input, $4/1M output
+        self.input_cost_per_token = 0.0000008
+        self.output_cost_per_token = 0.000004
 
     def complete(self, prompt: str, temperature: float = 0.3) -> str:
         """
@@ -57,7 +57,7 @@ class AnthropicLLMClient(LLMClient):
 
         Args:
             prompt: The prompt to send
-            temperature: Sampling temperature (ignored for claude-opus-4-7)
+            temperature: Sampling temperature (ignored - not supported by Anthropic API)
 
         Returns:
             The completion text

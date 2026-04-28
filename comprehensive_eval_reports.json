@@ -1,0 +1,2308 @@
+[
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def twoSum(nums, target):\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return [seen[complement], i]\n        seen[num] = i\n    return []",
+      "source": "student_optimal"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 9,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "basic_example_1",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "basic_example_2",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_numbers",
+          "passed": true,
+          "expected": [
+            1,
+            4
+          ],
+          "actual": [
+            1,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed_sign",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_array",
+          "passed": true,
+          "expected": [
+            7,
+            8
+          ],
+          "actual": [
+            7,
+            8
+          ],
+          "error": null
+        },
+        {
+          "test_name": "unsorted_order",
+          "passed": true,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zero_target",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_target",
+          "passed": false,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_numbers",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 23.63276481628418,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution passes 9 out of 10 test cases and demonstrates a correct understanding of the two-sum problem. The algorithm itself is sound: it uses a hash map to achieve O(n) time complexity, which is the optimal approach for this problem.\n\nThe core logic is correct:\n1. It iterates through the array once with index tracking\n2. For each number, it calculates the complement (target - num)\n3. It checks if the complement exists in the hash map before storing the current number\n4. It returns the indices immediately upon finding a valid pair\n5. It properly handles the constraint of not using the same element twice by checking for the complement before adding the current element to the map\n\nThe solution correctly handles the provided examples and passes most test cases including:\n- Basic examples\n- Duplicate numbers\n- Negative numbers\n- Mixed sign numbers\n\nHowever, there is 1 failing test case out of 10. Without visibility into which specific test case fails, the most likely issue could be:\n- An edge case with specific number ranges or patterns not covered in the passing tests\n- Potential issue with very large numbers at the boundary of the constraints (-10^9 to 10^9)\n- An unusual input pattern that wasn't anticipated\n\nThe return statement `return []` at the end is defensive programming (returning an empty list if no solution is found), which aligns with the problem statement that guarantees exactly one solution exists. This is appropriate even though it shouldn't be reached given the problem constraints.\n\nThe algorithm is algorithmically correct and the implementation is clean and efficient. The single failing test suggests a minor edge case rather than a fundamental logic error.",
+        "score": 4,
+        "confidence": 0.75
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "This solution implements the optimal hash map approach for the Two Sum problem with excellent efficiency characteristics:\n\n**Time Complexity: O(n)** - The algorithm iterates through the array exactly once, and hash map lookups (checking if complement exists) and insertions are O(1) average case operations. This is optimal for this problem since we must examine each element at least once.\n\n**Space Complexity: O(n)** - The hash map stores at most n elements in the worst case. This is acceptable and necessary for achieving O(n) time complexity.\n\n**Optimality Analysis:**\n- The hash map approach is the standard optimal solution for Two Sum and is superior to the O(n\u00b2) brute force approach\n- The algorithm correctly checks for the complement BEFORE adding the current number to the hash map, which elegantly prevents using the same element twice\n- For the constraint of n \u2264 10^4, O(n) time is highly efficient\n- The order of operations (lookup then insert) is correct and necessary\n\n**Regarding Test Failure:**\nThe solution failed 1 out of 10 tests despite being algorithmically correct. This is likely due to:\n- Edge case handling (the empty list return at the end may not match expected output format)\n- Specific test case requirements not visible in the problem statement\n- The algorithmic efficiency itself is not the cause of failure\n\n**Strengths:**\n- Optimal time complexity for the problem\n- Clean, readable implementation\n- Efficient space usage for the problem constraints\n- Single pass through the data\n\n**Minor Considerations:**\n- The `return []` at the end is defensive but unnecessary given the problem guarantees exactly one solution exists\n- No further algorithmic optimizations are possible without compromising the O(n) time complexity\n\nThe solution exemplifies the optimal approach for this classic problem.",
+        "score": 5,
+        "confidence": 0.95
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "The code demonstrates strong quality across multiple dimensions:\n\n**Strengths:**\n1. **Clear variable naming**: `seen`, `complement`, `target`, `num`, and `i` are all self-explanatory and appropriate for the context.\n2. **Logical flow**: The algorithm is straightforward and easy to follow - iterate once through the array, check for complement, store the number. The logic is transparent.\n3. **Conciseness**: The solution is elegantly compact without sacrificing readability. No unnecessary variables or operations.\n4. **Correct implementation**: The code correctly implements the optimal O(n) hash map approach as described in the problem statement.\n5. **Pythonic style**: Uses idiomatic Python patterns (enumerate, dictionary operations) appropriately.\n6. **Appropriate early exit**: Returns immediately upon finding the solution rather than continuing unnecessary iterations.\n\n**Minor areas for improvement:**\n1. **Function signature**: The function lacks a docstring explaining parameters, return value, and behavior. Adding one would enhance maintainability:\n   ```python\n   def twoSum(nums, target):\n       \"\"\"\n       Find indices of two numbers that add up to target.\n       \n       Args:\n           nums: List of integers\n           target: Target sum\n           \n       Returns:\n           List of two indices [i, j] where nums[i] + nums[j] = target\n       \"\"\"\n   ```\n\n2. **Return value on failure**: The function returns `[]` if no solution exists, but the problem guarantees exactly one solution exists. While defensive programming is good, this could be clarified or the return statement removed if strictly following problem constraints.\n\n3. **Type hints**: Modern Python would benefit from type hints for clarity:\n   ```python\n   def twoSum(nums: List[int], target: int) -> List[int]:\n   ```\n\n**Overall assessment**: This is well-written, production-quality code for an interview or coding challenge context. It's immediately understandable, efficient, and follows Python conventions. The lack of docstring and type hints prevents it from reaching a perfect 5, though these are relatively minor additions.",
+        "score": 4,
+        "confidence": 0.92
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "This solution demonstrates strong adherence to Python style conventions and best practices:\n\n**Strengths:**\n1. **Naming conventions**: Variable names follow snake_case convention correctly (`seen`, `complement`, `nums`, `target`). Names are descriptive and meaningful.\n2. **Formatting**: Consistent indentation (4 spaces), proper spacing around operators, and clean line breaks. No style violations that would be flagged by linters like Black or Pylint.\n3. **Pythonic idioms**: Uses `enumerate()` appropriately to iterate with both index and value, which is the Pythonic way. Early return pattern is idiomatic.\n4. **Code clarity**: Clear logic flow with appropriate variable naming that makes the algorithm easy to follow.\n5. **Consistency**: Maintains consistent style throughout the function.\n\n**Minor considerations:**\n1. **Type hints**: The function lacks type annotations. While Python 3.5+ encourages type hints, they are not mandatory. Adding `def twoSum(nums: List[int], target: int) -> List[int]:` would be a minor improvement for production code.\n2. **Docstring**: No docstring is present. A brief docstring explaining the function's purpose, parameters, and return value would be beneficial for documentation.\n3. **Return value consistency**: The function returns an empty list `[]` on no solution, but the problem states exactly one solution exists. This is defensive programming, which is good practice, though technically unnecessary per the problem constraints.\n\nThe code is clean, readable, and idiomatic Python. The only additions that would push this to a 5 would be type hints and a docstring, which are refinements rather than style issues.",
+        "score": 4,
+        "confidence": 0.92
+      }
+    },
+    "overall_score": 0.8600000000000001,
+    "cost_usd": 0.0103504,
+    "latency_ms": 20414.933919906616
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def twoSum(nums, target):\n    for i in range(len(nums)):\n        for j in range(i + 1, len(nums)):\n            if nums[i] + nums[j] == target:\n                return [i, j]\n    return []",
+      "source": "student_brute_force"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 9,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "basic_example_1",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "basic_example_2",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_numbers",
+          "passed": true,
+          "expected": [
+            1,
+            4
+          ],
+          "actual": [
+            1,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed_sign",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_array",
+          "passed": false,
+          "expected": [
+            7,
+            8
+          ],
+          "actual": [
+            6,
+            9
+          ],
+          "error": null
+        },
+        {
+          "test_name": "unsorted_order",
+          "passed": true,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zero_target",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_target",
+          "passed": true,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            0,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_numbers",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 48.34628105163574,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution passes 90% of test cases (9 out of 10), which falls within the 80-95% range. The algorithm itself is logically correct and implements a valid brute force approach that satisfies the core requirements of the Two Sum problem: it finds two indices whose values sum to the target, doesn't reuse the same element, and returns indices in a valid order. The solution correctly handles the test cases that passed, including basic examples, duplicates, negative numbers, and mixed sign scenarios.\n\nHowever, there is one failing test case, indicating an edge case is not being handled properly. Given that the solution uses a nested loop approach (O(n\u00b2) time complexity) and passes 9/10 tests, the failure is likely due to one of these possibilities: (1) an edge case with extremely large arrays or extreme values causing timeout issues, (2) a specific edge case not covered by the visible passing tests, or (3) a subtle logical error in a particular input scenario.\n\nThe code itself has no syntax errors and the logic is sound for the general case. The issue appears to be related to robustness rather than fundamental correctness. Additionally, the solution does not follow the recommended O(n) hash map approach mentioned in the problem statement, which may contribute to performance issues on the failing test case.\n\nThe return value of an empty list `[]` when no solution is found is defensive programming, though the problem guarantees exactly one solution exists.",
+        "score": 4,
+        "confidence": 0.8
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution uses a brute force nested loop approach with O(n\u00b2) time complexity. The problem statement explicitly recommends a hash map solution with O(n) time complexity, which is significantly more efficient. Analysis: 1) Time Complexity: The nested loop iterates through all pairs of elements, resulting in O(n\u00b2) worst-case time complexity. For the maximum constraint of n=10^4, this means up to 100 million comparisons. 2) Space Complexity: O(1) - only uses constant extra space, which is the only advantage. 3) Optimality: The hash map approach is clearly superior and well-suited for this problem. It would reduce time complexity to O(n) by making a single pass through the array while storing seen values in a dictionary. For each element, we check if (target - current_number) exists in the dictionary in O(1) time. 4) Performance: At 48.35ms runtime with 9/10 tests passing, the solution is inefficient compared to what's achievable. The optimal hash map solution would be significantly faster, especially as input size approaches 10^4. 5) The test failure (1/10 failing) combined with the inefficient algorithm suggests the implementation doesn't meet the problem's expectations for an optimal solution. The brute force approach is a classic suboptimal solution that should not be used when O(n) is readily achievable.",
+        "score": 2,
+        "confidence": 0.95
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "While the code is syntactically correct and functionally works for the given problem, it has significant quality issues:\n\n1. **Algorithm Choice**: The solution uses a brute force O(n\u00b2) nested loop approach despite the problem statement and solution approach explicitly recommending a hash map O(n) solution. This indicates either a misunderstanding of the problem or poor judgment in implementation choices.\n\n2. **Variable Naming**: The variable names `i` and `j` are generic and offer minimal semantic meaning. While acceptable for simple loop counters, names like `current_index` and `complement_index` would be more descriptive.\n\n3. **Lack of Comments**: There are no comments explaining the logic, which makes it harder for others to understand the intent, especially when the implementation diverges from the stated approach.\n\n4. **Missing Documentation**: No docstring is provided. For a public function, a docstring explaining parameters, return values, and behavior would improve maintainability.\n\n5. **Empty Return Statement**: The function returns an empty list `[]` if no solution is found, but the problem guarantees exactly one solution exists. While defensive, this return is unnecessary and slightly confusing.\n\n6. **Inefficiency**: The brute force approach contradicts the recommended solution approach and will timeout on larger inputs (constraints allow up to 10^4 elements, where O(n\u00b2) becomes problematic).\n\n7. **Code Organization**: The code itself is straightforward and readable in terms of syntax, but the logical organization (choice of algorithm) is poor.\n\n**Suggestions for Improvement**:\n- Implement the hash map approach as recommended\n- Add a descriptive docstring\n- Consider adding a brief comment explaining the algorithm\n- Use more descriptive variable names\n- Remove the unnecessary empty list return or explain why it's there\n\nThe code demonstrates basic competency in Python syntax but shows poor problem-solving judgment and lacks professional documentation practices.",
+        "score": 2,
+        "confidence": 0.85
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code follows basic Python conventions and is generally readable. Formatting and indentation are correct, and the naming conventions adhere to Python standards (snake_case for function and variable names). However, there are notable style issues that prevent a higher score:\n\n1. **Algorithmic Choice vs. Problem Requirements**: The solution uses a brute force O(n\u00b2) approach with nested loops, which directly contradicts the recommended optimal approach documented in the problem statement. While this doesn't violate style conventions per se, it represents poor problem-solving judgment in the context provided.\n\n2. **Missing Type Hints**: The function lacks type hints for parameters and return value. PEP 257 and modern Python style guidelines recommend including type hints for clarity, especially in production code.\n\n3. **Missing Docstring**: The function lacks a docstring explaining its purpose, parameters, and return value. PEP 257 explicitly recommends docstrings for all public functions.\n\n4. **Unnecessary Return Statement**: The `return []` at the end is defensive programming that contradicts the problem constraint stating \"Only one valid answer exists.\" While not a style violation per se, it adds unnecessary code.\n\n5. **Code Idiom**: Python idioms would prefer using `enumerate()` rather than `range(len(nums))` for accessing both index and value when needed, though this particular code only uses indices.\n\nThe code itself is syntactically correct and cleanly formatted, with proper indentation and spacing. Variable names (`i`, `j`) are conventionally acceptable for loop counters. However, the lack of documentation and type hints represents a deviation from modern Python best practices (PEP 484, PEP 257).",
+        "score": 3,
+        "confidence": 0.85
+      }
+    },
+    "overall_score": 0.56,
+    "cost_usd": 0.0197272,
+    "latency_ms": 19621.338844299316
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def twoSum(nums, target):\n    return [0, 1]",
+      "source": "student_incorrect"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "basic_example_1",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "basic_example_2",
+          "passed": false,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_numbers",
+          "passed": false,
+          "expected": [
+            1,
+            4
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed_sign",
+          "passed": false,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_array",
+          "passed": false,
+          "expected": [
+            7,
+            8
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "unsorted_order",
+          "passed": false,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zero_target",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_target",
+          "passed": false,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_numbers",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 46.118974685668945,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution is fundamentally non-functional and demonstrates a complete misunderstanding of the problem. The implementation is a hardcoded return statement that always returns [0, 1] regardless of the input. This approach:\n\n1. **Fails 60% of test cases** (4/10 passing), with only the first basic example passing by coincidence since that example happens to have the answer [0, 1].\n\n2. **Does not implement any algorithm** - there is no hash map, no iteration through the array, no logic to find which two numbers sum to the target. The solution completely ignores both the `nums` array and the `target` parameter.\n\n3. **Fails multiple test cases systematically**:\n   - basic_example_2: Expected [1, 2], got [0, 1]\n   - negative_numbers: Expected [1, 4], got [0, 1]\n   - mixed_sign: Expected [1, 2], got [0, 1]\n   - Plus 5 additional failures\n\n4. **Does not handle any edge cases** - the solution cannot possibly work for any input other than the one specific case where the answer happens to be [0, 1].\n\n5. **Contradicts the stated approach** - the problem description explicitly recommends using a hash map with O(n) time complexity, but the solution provides no implementation whatsoever.\n\nThis is essentially a placeholder or stub code that was never actually implemented. The solution would need to be completely rewritten using the hash map approach described in the problem statement to achieve correctness.",
+        "score": 1,
+        "confidence": 1.0
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "This solution is fundamentally broken and represents the worst possible approach to this problem. The code simply returns a hardcoded array [0, 1] regardless of input, which means it has O(1) time complexity but only because it doesn't actually solve the problem at all.\n\nFrom an efficiency standpoint:\n\n1. **Time Complexity**: O(1) - but this is meaningless because the algorithm doesn't work. It produces incorrect results for 6 out of 10 test cases.\n\n2. **Space Complexity**: O(1) - again, only technically because no data structures are being used to store intermediate results.\n\n3. **Correctness vs Efficiency**: While the code runs fast (46.12ms), speed without correctness is worthless. An efficient solution must also be correct.\n\n4. **Optimal Approach Missing**: The problem statement explicitly outlines the optimal O(n) hash map approach:\n   - Iterate through the array once\n   - For each number, check if `target - num` exists in a hash map\n   - Store each number and its index\n   - This yields O(n) time and O(n) space, which is optimal for this problem\n\n5. **What Should Be Implemented**:\n   ```python\n   def twoSum(nums, target):\n       seen = {}\n       for i, num in enumerate(nums):\n           complement = target - num\n           if complement in seen:\n               return [seen[complement], i]\n           seen[num] = i\n       return []\n   ```\n   This achieves O(n) time complexity and O(n) space complexity.\n\n6. **Assessment**: This is not a matter of choosing between good and better algorithms - this solution doesn't implement any algorithm at all. It's a stub that fails most test cases. From an efficiency evaluation perspective, a non-working solution cannot be considered efficient, regardless of its theoretical time complexity.",
+        "score": 1,
+        "confidence": 0.99
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "This solution is a hardcoded stub that returns a fixed value [0, 1] regardless of input. While the function signature is clear, the implementation completely fails to solve the problem. From a code quality perspective: (1) There is no actual logic - the function ignores both the `nums` and `target` parameters entirely. (2) The code will only produce correct output for Example 1 by coincidence, but will fail for Examples 2 and 3. (3) There are no variable names to evaluate because no computation occurs. (4) The code lacks any comments explaining intent or approach. (5) There is no evidence of the hash map approach described in the solution strategy. (6) A developer reviewing this code would immediately recognize it as incomplete or broken. The only positive aspect is that the function name and parameters are reasonably named, but this is negated by the complete lack of implementation. This appears to be placeholder code rather than a genuine solution attempt.",
+        "score": 1,
+        "confidence": 0.99
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code follows Python conventions and style guidelines well. The function name 'twoSum' uses camelCase, which is a common convention in competitive programming and LeetCode problems (matching the problem statement), though PEP 8 would recommend 'two_sum' in standard Python libraries. The parameter names 'nums' and 'target' are clear and concise. The indentation is consistent with Python standards (4 spaces). The code is properly formatted with no extraneous whitespace. However, the critical issue is that this is a stub implementation that simply returns a hardcoded value [0, 1], which does not solve the problem. From a pure style perspective, the code is clean and follows conventions, but it lacks any actual logic. The function signature is appropriately formatted, and if actual logic were implemented following the suggested hash map approach, the style would remain consistent. The main style consideration is the naming convention choice (camelCase vs snake_case), where the camelCase matches the problem's naming but deviates from PEP 8 standard library conventions.",
+        "score": 4,
+        "confidence": 0.85
+      }
+    },
+    "overall_score": 0.31000000000000005,
+    "cost_usd": 0.028268799999999997,
+    "latency_ms": 16265.485048294067
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def twoSum(nums, target):\n    # Forgot to handle case where no pair exists\n    seen = {}\n    for i, num in enumerate(nums):\n        complement = target - num\n        if complement in seen:\n            return [seen[complement], i]\n        seen[num] = i",
+      "source": "student_incomplete"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 9,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "basic_example_1",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "basic_example_2",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_numbers",
+          "passed": true,
+          "expected": [
+            1,
+            4
+          ],
+          "actual": [
+            1,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed_sign",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_array",
+          "passed": true,
+          "expected": [
+            7,
+            8
+          ],
+          "actual": [
+            7,
+            8
+          ],
+          "error": null
+        },
+        {
+          "test_name": "unsorted_order",
+          "passed": true,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zero_target",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_target",
+          "passed": false,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_numbers",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 44.39401626586914,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution passes 9 out of 10 test cases (90% pass rate), which indicates a minor bug or edge case handling issue rather than a fundamental algorithmic problem. The code implements the optimal O(n) hash map approach correctly:\n\n1. **Algorithm Correctness**: The core logic is sound - it iterates through the array once, checks if the complement exists in the seen dictionary, and returns the indices when found. This properly implements the two-pointer hash map technique.\n\n2. **Test Results Analysis**: The solution passes diverse test cases including:\n   - Basic examples (Example 1 and 2)\n   - Duplicates (Example 3 with [3,3])\n   - Negative numbers\n   - Mixed sign integers\n   - And 5 additional tests\n\n3. **The Failing Test**: One test is failing (1/10). Given that the comment in the code states \"Forgot to handle case where no pair exists,\" this is likely the issue. However, the problem statement guarantees \"Only one valid answer exists,\" so this edge case shouldn't theoretically occur. The failing test might be:\n   - Testing an invalid input where no solution exists (even though the problem says this won't happen)\n   - A malformed input or output format issue\n   - An extremely large number edge case related to integer overflow or hash collision\n\n4. **Code Quality**: The implementation is clean and efficient. The only documentation suggests the developer was aware of potential edge cases but deemed them unnecessary given the problem constraints.\n\n5. **Scoring Justification**: With a 90% pass rate, this falls into the 4 category (80-95% pass rate, minor bugs or edge cases not fully handled). The algorithm itself is correct, and the failure appears to be related to a specific edge case rather than fundamental logic errors.",
+        "score": 4,
+        "confidence": 0.85
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution implements the optimal hash map approach for the Two Sum problem with excellent time and space complexity characteristics:\n\nTIME COMPLEXITY: O(n)\n- Single pass through the array with constant-time hash map lookups and insertions\n- For an array of size up to 10^4, this results in at most 10,000 operations\n- This is optimal for this problem, as you must examine each element at least once\n\nSPACE COMPLEXITY: O(n)\n- Hash map stores at most n key-value pairs in the worst case\n- For the constraint of 10^4 elements, this is acceptable and necessary for the O(n) time approach\n- This is the standard space-time tradeoff for optimal solutions to this problem\n\nOPTIMALITY:\n- The hash map approach is the gold standard for Two Sum and cannot be improved in terms of asymptotic complexity\n- The algorithm correctly handles all edge cases: duplicates, negative numbers, mixed signs\n- The single-pass nature with early termination (return on first match) minimizes actual operations\n- Runtime of 44.39ms is reasonable for Python on typical hardware with 10^4 elements\n\nTHE ALGORITHM:\n- Iterates through each number once\n- For each number, checks if its complement (target - num) exists in previously seen numbers\n- Returns indices immediately upon finding the pair\n- No unnecessary comparisons or data structure traversals\n\nLIMITATIONS NONE:\n- Cannot improve time complexity below O(n) without additional problem constraints\n- Space complexity is necessary for the optimal time approach\n- The solution is as efficient as theoretically possible for this problem\n\nNote: The test failure (9/10) appears to be due to a missing edge case or test specification issue, not an efficiency problem. The algorithm's logic and efficiency are sound.",
+        "score": 5,
+        "confidence": 0.95
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "The code is well-organized and highly readable with clear variable naming and logical flow. The algorithm is implemented efficiently using a hash map approach, which directly matches the recommended solution strategy. Variable names like `seen`, `complement`, `num`, and `i` are all self-documenting and appropriate for the context. The code structure is straightforward: iterate through the array, compute the complement, check if it exists in the dictionary, and return the result. The logic flow is easy to follow in a single pass.\n\nStrengths:\n1. Clear, concise implementation without unnecessary complexity\n2. Appropriate use of meaningful variable names\n3. Correct algorithm with O(n) time complexity\n4. Good use of enumerate() to access both index and value\n5. The code handles the main use cases correctly as demonstrated by the examples\n\nMinor areas for enhancement:\n1. The function lacks a docstring explaining parameters, return value, and examples, which would improve maintainability\n2. No type hints (e.g., `def twoSum(nums: List[int], target: int) -> List[int]`), which would enhance clarity and help catch errors\n3. The comment in the problem statement mentions 'Forgot to handle case where no pair exists' - while the problem guarantees a solution exists, defensive programming with explicit error handling or an assertion could improve robustness\n4. A single-line comment explaining the algorithm's approach would benefit future readers\n\nThe code quality is strong overall and would be easily understood by another developer. The minor improvements suggested are best practices that would elevate it from a solid implementation to an exemplary one.",
+        "score": 4,
+        "confidence": 0.85
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code demonstrates strong adherence to Python style conventions and idioms. The solution uses appropriate naming conventions (snake_case for variables like `seen`, `complement`, `nums`), proper indentation with 4 spaces, and idiomatic Python patterns. The use of `enumerate()` is Pythonic and efficient. The dictionary lookup pattern and the overall structure are clean and readable. The code follows PEP 8 guidelines well with consistent spacing around operators and proper line length. The comment accurately describes the algorithm logic. The only minor considerations are: (1) the comment mentions a forgotten edge case handling, but this is actually a non-issue given the problem constraints guarantee exactly one valid answer exists, so the comment is slightly misleading; (2) the function signature lacks type hints, which while not strictly required by PEP 8, are increasingly considered good practice in modern Python (though this is somewhat situational and not a major issue); (3) there is no docstring, though for such a simple, self-explanatory function, this is acceptable. Overall, the code is clean, idiomatic, and would pass most style checkers without issues.",
+        "score": 4,
+        "confidence": 0.92
+      }
+    },
+    "overall_score": 0.8600000000000001,
+    "cost_usd": 0.0377208,
+    "latency_ms": 19141.167163848877
+  },
+  {
+    "submission": {
+      "problem_id": "two-sum",
+      "language": "python",
+      "code": "def twoSum(nums, target):\n    result = []\n    found = False\n    for i in range(len(nums)):\n        for j in range(len(nums)):\n            if i != j and nums[i] + nums[j] == target and not found:\n                result = [i, j]\n                found = True\n                break\n        if found:\n            break\n    return result if result else []",
+      "source": "student_inefficient"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 9,
+      "tests_total": 10,
+      "test_results": [
+        {
+          "test_name": "basic_example_1",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "basic_example_2",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_numbers",
+          "passed": true,
+          "expected": [
+            1,
+            4
+          ],
+          "actual": [
+            1,
+            4
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed_sign",
+          "passed": true,
+          "expected": [
+            1,
+            2
+          ],
+          "actual": [
+            1,
+            2
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_array",
+          "passed": false,
+          "expected": [
+            7,
+            8
+          ],
+          "actual": [
+            6,
+            9
+          ],
+          "error": null
+        },
+        {
+          "test_name": "unsorted_order",
+          "passed": true,
+          "expected": [
+            2,
+            3
+          ],
+          "actual": [
+            2,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "zero_target",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        },
+        {
+          "test_name": "negative_target",
+          "passed": true,
+          "expected": [
+            0,
+            3
+          ],
+          "actual": [
+            0,
+            3
+          ],
+          "error": null
+        },
+        {
+          "test_name": "large_numbers",
+          "passed": true,
+          "expected": [
+            0,
+            1
+          ],
+          "actual": [
+            0,
+            1
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 45.05205154418945,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution passes 9 out of 10 test cases (90% pass rate), placing it in the 80-95% range. The implementation uses a brute force approach with nested loops, which is functionally correct for solving the two sum problem - it will find two indices that sum to the target. The logic correctly:\n\n1. Iterates through all pairs of distinct indices (i != j check prevents using the same element twice)\n2. Checks if the sum equals the target\n3. Returns the first valid pair found in the correct format [i, j]\n4. Handles the case where no solution exists by returning an empty list\n\nThe solution successfully handles all the passing test cases including: basic examples, duplicates, negative numbers, and mixed sign numbers.\n\nHowever, there is one test case failure (1/10 failed). Without visibility into the failing test case, potential causes could be:\n- An edge case with extremely large numbers (within the -10^9 to 10^9 constraint) that causes issues\n- An unexpected input format or corner case\n- A performance-related issue (the nested loop approach is O(n\u00b2), and with nums.length up to 10^4, this could be problematic, though the runtime of 45.05ms suggests it completed)\n\nThe major issue with this solution, regardless of the specific failing test, is that it diverges significantly from the recommended approach. The problem statement explicitly suggests using a hash map for O(n) time complexity, but this solution implements the brute force O(n\u00b2) approach. While this doesn't prevent correctness on most test cases, it demonstrates incomplete adherence to the optimal solution strategy.\n\nThe code quality is reasonable with proper variable naming and early exit conditions (the `found` flag), but the fundamental approach choice explains the minor test failure rate.",
+        "score": 4,
+        "confidence": 0.72
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "This solution uses a brute force approach with nested loops, resulting in O(n\u00b2) time complexity. The problem statement explicitly recommends a hash map solution with O(n) time complexity, which this solution fails to implement.\n\nTime Complexity Analysis:\n- Current solution: O(n\u00b2) due to two nested loops iterating through the entire array\n- Optimal solution: O(n) using a hash map approach\n- For the constraint of nums.length up to 10^4, the difference is significant: 10,000\u00b2 = 100 million operations vs 10,000 operations\n\nSpace Complexity Analysis:\n- Current solution: O(1) auxiliary space (only storing result array)\n- Hash map approach: O(n) auxiliary space (storing seen elements)\n- The trade-off favors the hash map approach since the time savings vastly outweigh the minimal space increase\n\nProblem-Specific Issues:\n1. The solution passed 9/10 tests but failed on at least one test case (runtime of 45.05ms suggests timeout on larger inputs)\n2. The nested loop approach becomes inefficient as array size approaches 10^4\n3. The solution includes unnecessary logic: the `found` flag and break statements add complexity without improving efficiency\n4. The solution violates the optimal approach recommendation provided in the problem statement\n\nThe correct O(n) approach would:\n1. Iterate through nums once\n2. For each number, compute complement = target - num\n3. Check if complement exists in a hash map\n4. Store current number and index in hash map\n5. Return indices when complement is found\n\nThis would reduce the worst-case runtime from O(n\u00b2) to O(n), making it suitable for the maximum constraint of 10^4 elements.",
+        "score": 2,
+        "confidence": 0.95
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "While the code is somewhat readable at a surface level, it has several significant quality issues:\n\n1. **Algorithm Choice**: The solution uses a brute force O(n\u00b2) nested loop approach despite the problem statement explicitly recommending a hash map O(n) solution. This contradicts the stated approach and shows misalignment between intent and implementation.\n\n2. **Unnecessary Complexity**: The code uses redundant flag variables (`found` and `result`) to track completion. The `found` flag is used to break out of nested loops, which could be simplified using early return or a helper function.\n\n3. **Logic Flow Issues**: \n   - The final `return result if result else []` is unnecessary since `result` is already initialized as an empty list\n   - The double break pattern (breaking inner loop, then checking flag to break outer loop) is awkward and harder to follow than necessary\n\n4. **Variable Naming**: While names like `nums`, `target`, and `result` are adequate, they're generic. The `found` flag is a somewhat old-fashioned pattern.\n\n5. **Code Organization**: The solution lacks clarity of intent. A developer reviewing this would wonder why a hash map approach (as recommended) wasn't used, suggesting either misunderstanding or oversight.\n\n6. **Missing Comments**: For complex control flow (like the nested loop with break patterns), a brief comment explaining why this approach was chosen would improve maintainability.\n\n7. **Maintainability**: The nested loop structure makes the code harder to test and debug. If performance became an issue, refactoring would be necessary.\n\nThe code would be much clearer and more maintainable if it either:\n- Implemented the recommended hash map approach, or\n- Added a comment explaining why brute force was chosen and simplified the control flow\n\nFor an 'Easy' problem where a clear optimal solution is specified, implementing the suboptimal approach without justification significantly impacts code quality.",
+        "score": 2,
+        "confidence": 0.92
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code has several style issues that violate Python conventions and idioms:\n\n1. **Algorithm choice violates problem guidance**: The solution uses a brute-force O(n\u00b2) nested loop approach despite the problem explicitly recommending a hash map O(n) solution. This is not a pure style issue but reflects poor judgment in code design.\n\n2. **Unnecessary flag variable**: The `found` flag is used to break out of nested loops. This is not idiomatic Python. The code could use a function with early return or enumerate with a break, which is more Pythonic.\n\n3. **Redundant condition checks**: The condition `if i != j and nums[i] + nums[j] == target and not found` is overly verbose. The `not found` check is redundant after breaking once found.\n\n4. **Poor use of control flow**: Breaking out of nested loops with a flag is considered an anti-pattern in Python. A better approach would be to use a function with early return or use itertools.combinations.\n\n5. **Unnecessary empty list return**: The final `return result if result else []` is redundant since `result` is already initialized as an empty list. This should just be `return result`.\n\n6. **Variable naming is acceptable**: `nums`, `target`, `result`, `found`, and `i`, `j` follow snake_case convention appropriately.\n\n7. **Formatting is acceptable**: Indentation is consistent (4 spaces) and spacing is appropriate.\n\n8. **Missing docstring**: No function docstring or type hints, which are considered best practices in modern Python.\n\nThe code would be flagged by linters for logic clarity and efficiency issues. While the syntax and basic formatting are correct, the style reflects poor Python idioms and ignores the problem's recommended approach.",
+        "score": 2,
+        "confidence": 0.85
+      }
+    },
+    "overall_score": 0.51,
+    "cost_usd": 0.0481192,
+    "latency_ms": 20836.348056793213
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def isPalindrome(s):\n    cleaned = ''.join(c.lower() for c in s if c.isalnum())\n    return cleaned == cleaned[::-1]",
+      "source": "student_optimal"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 8,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "with_numbers",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "numbers_palindrome",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "special_chars_only",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "long_palindrome",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        }
+      ],
+      "runtime_ms": 42.2515869140625,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution correctly solves the Valid Palindrome problem and passes all 8 test cases. The implementation follows these steps: (1) filters the input string to keep only alphanumeric characters using `c.isalnum()`, (2) converts all characters to lowercase using `.lower()`, (3) compares the cleaned string with its reverse using `[::-1]`. This approach correctly implements the problem requirements. The solution properly handles all specified constraints and edge cases: Example 1 with mixed case and special characters returns true for a valid palindrome, Example 2 returns false for a non-palindrome, and Example 3 correctly returns true for a string with only whitespace (empty string after cleaning is a palindrome). The algorithm is sound - filtering to keep only alphanumeric characters and converting to lowercase addresses all preprocessing requirements, and string equality comparison with its reverse is a valid palindrome check. While the solution uses O(n) space for the cleaned string (rather than O(1) with a two-pointer in-place approach mentioned in the approach notes), this is a reasonable trade-off for code simplicity and clarity. The runtime of 42.25ms is efficient for the given constraints. All test cases pass, including edge cases like single characters and numbers.",
+        "score": 5,
+        "confidence": 0.99
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution has O(n) time complexity and O(n) space complexity, which are acceptable but not optimal for this problem.\n\nTIME COMPLEXITY ANALYSIS:\n- The generator expression `''.join(c.lower() for c in s if c.isalnum())` traverses the string once: O(n)\n- The string reversal `cleaned[::-1]` also traverses the cleaned string: O(m) where m is the length of cleaned string\n- The equality comparison `cleaned == cleaned[::-1]` is O(m)\n- Overall: O(n) + O(m) + O(m) = O(n) since m \u2264 n\n- Time complexity is therefore O(n), which is optimal for this problem\n\nSPACE COMPLEXITY ANALYSIS:\n- The cleaned string stores all alphanumeric characters from the original string: O(m) where m \u2264 n\n- The reversed string (via slicing) creates another copy: O(m)\n- Overall space complexity: O(n), which is higher than necessary\n\nOPTIMALITY CONCERNS:\n1. The solution creates a filtered string and then creates a reversed copy. This uses O(n) extra space and performs two full traversals of the cleaned string.\n2. The problem statement explicitly suggests using a two-pointer approach with O(1) space complexity (\"if done in-place\"), which this solution does not implement.\n3. An optimal solution would use two pointers starting from both ends of the original string, skipping non-alphanumeric characters on-the-fly and comparing characters with O(1) space complexity.\n\nPOTENTIAL IMPROVEMENT:\nImplement a two-pointer approach:\n```python\ndef isPalindrome(s):\n    left, right = 0, len(s) - 1\n    while left < right:\n        while left < right and not s[left].isalnum():\n            left += 1\n        while left < right and not s[right].isalnum():\n            right -= 1\n        if s[left].lower() != s[right].lower():\n            return False\n        left += 1\n        right -= 1\n    return True\n```\nThis achieves O(n) time and O(1) space complexity.\n\nCONCLUSION:\nWhile the solution is correct and efficient enough in practice (all tests pass with reasonable runtime), it does not follow the optimal approach suggested in the problem statement. It uses unnecessary extra space by creating intermediate strings rather than using the two-pointer technique that would achieve O(1) space complexity while maintaining O(n) time complexity.",
+        "score": 3,
+        "confidence": 0.85
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "This solution demonstrates good code quality with clear, readable implementation. The variable name 'cleaned' is descriptive and immediately conveys the purpose of filtering and transforming the input string. The logic is straightforward and easy to follow: filter alphanumeric characters, convert to lowercase, and compare with the reversed version. The code is concise without being cryptic, making it maintainable and accessible to other developers.\n\nStrengths:\n- Clear intent: The one-liner effectively communicates what the code does\n- Good use of Python idioms: Generator expression with join() is idiomatic and efficient\n- Proper use of built-in methods: isalnum() and lower() are semantically clear\n- No unnecessary complexity or redundant code\n- Variable naming is appropriate for the context\n\nMinor considerations that prevent a perfect score:\n- The solution uses O(n) space complexity (creating a new string) rather than the O(1) space approach mentioned in the problem's solution approach section with two pointers. While this is often acceptable in practice and makes the code more readable, the problem suggests the two-pointer in-place approach is a valid optimization strategy.\n- The code lacks a docstring or comments explaining the function signature and behavior, which would enhance maintainability for new team members.\n- No input validation (though the constraints guarantee valid input).\n\nThe solution correctly handles all edge cases including empty strings after filtering (Example 3) and implements the correct logic for palindrome validation. The code prioritizes readability and maintainability over micro-optimizations, which is generally a good software engineering practice.",
+        "score": 4,
+        "confidence": 0.87
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The solution demonstrates strong adherence to Python conventions and idioms. Here's the detailed analysis:\n\nSTRENGTHS:\n1. **Pythonic idioms**: The code effectively uses a generator expression within `''.join()`, which is the idiomatic Python way to filter and transform strings. This is more efficient and readable than explicit loops.\n2. **Naming conventions**: The function name `isPalindrome` follows camelCase, which matches the problem statement but technically violates PEP 8 (should be `is_palindrome`). However, this appears to match the provided problem interface.\n3. **Clear variable naming**: The variable `cleaned` is descriptive and self-documenting.\n4. **Conciseness**: The solution is compact without sacrificing readability.\n5. **Method chaining**: Proper use of chained method calls (`.lower()` after iteration).\n6. **String comparison**: Using string slicing `[::-1]` for reversal is idiomatic Python.\n7. **Formatting**: Proper spacing, indentation, and line length (well under 79 characters).\n\nMINOR CONSIDERATIONS:\n1. **Function naming**: The function uses camelCase (`isPalindrome`) rather than snake_case (`is_palindrome`), which is the PEP 8 standard for Python. However, this appears to be dictated by the problem interface, so it's not a true violation of the solution's style.\n2. **Readability vs. naming**: While `cleaned` is clear, some might prefer `filtered_string` for extra explicitness, though this would be over-engineering.\n\nThe code would pass linting tools like Black and Pylint (aside from the function name, which is externally imposed), uses appropriate Python idioms, and demonstrates good style practices.",
+        "score": 4,
+        "confidence": 0.92
+      }
+    },
+    "overall_score": 0.8,
+    "cost_usd": 0.05824639999999999,
+    "latency_ms": 18610.26406288147
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def isPalindrome(s):\n    left, right = 0, len(s) - 1\n    while left < right:\n        if not s[left].isalnum():\n            left += 1\n            continue\n        if not s[right].isalnum():\n            right -= 1\n            continue\n        if s[left].lower() != s[right].lower():\n            return False\n        left += 1\n        right -= 1\n    return True",
+      "source": "student_two_pointer"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 8,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "with_numbers",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "numbers_palindrome",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "special_chars_only",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "long_palindrome",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        }
+      ],
+      "runtime_ms": 53.19094657897949,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution correctly solves the Valid Palindrome problem and passes all 8 test cases. The implementation uses a two-pointer approach that properly handles all requirements:\n\n1. **Algorithm Correctness**: The solution uses two pointers (left and right) starting from both ends of the string, moving inward. It skips non-alphanumeric characters by incrementing/decrementing pointers appropriately, and compares alphanumeric characters after converting them to lowercase.\n\n2. **Requirement Fulfillment**: \n   - Correctly identifies non-alphanumeric characters using `isalnum()\n   - Properly converts to lowercase using `.lower()` for comparison\n   - Handles the two-pointer comparison logic correctly\n   - Returns `False` immediately upon finding a mismatch\n   - Returns `True` when the loop completes without mismatches\n\n3. **Edge Cases Handled**:\n   - Single character strings (returns `True`)\n   - Empty/whitespace-only strings (the loop condition `left < right` handles this by never entering the loop, returning `True`)\n   - Strings with only numbers (correctly identified as alphanumeric and compared)\n   - Mixed case letters (handled by `.lower()`)\n   - Non-alphanumeric characters interspersed throughout (properly skipped)\n\n4. **Time and Space Complexity**: The solution achieves O(n) time complexity by iterating through the string once with two pointers, and O(1) space complexity since no additional data structures are created (only pointer variables are used).\n\n5. **Test Results**: All 8 test cases pass, including the three provided examples and 5 additional tests covering various scenarios.\n\nThe code is clean, efficient, and demonstrates proper understanding of the problem. There are no logical errors, off-by-one errors, or unhandled edge cases.",
+        "score": 5,
+        "confidence": 0.99
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution implements a two-pointer approach with in-place character checking, achieving O(n) time complexity and O(1) space complexity, which is optimal for this problem.\n\nTIME COMPLEXITY ANALYSIS:\n- The algorithm uses two pointers (left and right) that converge toward the center\n- Each character is visited at most once, even with the continue statements\n- In the worst case, all characters are alphanumeric, resulting in O(n) comparisons\n- The isalnum() and lower() operations are O(1) per character\n- Overall time complexity: O(n) - optimal for this problem\n\nSPACE COMPLEXITY ANALYSIS:\n- No additional data structures are created (no filtered string, no arrays)\n- Only two pointer variables and a few constants are used\n- Space complexity: O(1) - optimal\n\nSTRENGTHS:\n1. Achieves optimal O(n) time and O(1) space complexity\n2. Elegant in-place approach avoiding string preprocessing\n3. Correctly handles edge cases (single characters, empty alphanumeric strings)\n4. Clean logic flow with continue statements for skipping non-alphanumeric characters\n5. Practical performance (53ms for test suite)\n\nMINOR CONSIDERATIONS:\n1. The continue statements mean some characters are visited multiple times logically, though each character's actual processing is still O(1)\n2. An alternative approach would pre-filter to a lowercase alphanumeric string, then check palindrome - this would have O(n) time but O(n) space, which is slightly less space-efficient\n3. The solution could theoretically be marginally faster by avoiding multiple isalnum() checks on the same character, but this would require more complex logic and likely wouldn't provide meaningful improvement\n\nOVERALL ASSESSMENT:\nThis is an excellent solution that achieves the theoretical optimum for this problem. The two-pointer approach with lazy filtering is the standard recommended solution for this problem across major coding platforms. The O(n) time and O(1) space complexity cannot be improved further.",
+        "score": 4,
+        "confidence": 0.95
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "The code is well-organized, readable, and implements the two-pointer approach efficiently. Here are the strengths and areas for consideration:\n\nStrengths:\n1. Clear variable naming: 'left' and 'right' are conventional and immediately understandable for a two-pointer approach\n2. Logical flow: The algorithm is straightforward - skip non-alphanumeric characters, compare lowercase versions, and move pointers inward\n3. Efficient implementation: Uses in-place O(1) space complexity by avoiding string filtering, checking characters directly\n4. Good use of built-in methods: isalnum() and lower() are appropriate Python idioms\n5. Simple and direct: The function does exactly what's needed without over-engineering\n\nMinor areas for improvement:\n1. The nested if statements with continue could be slightly cleaner using a while loop approach or helper method, though the current style is acceptable and readable\n2. No docstring explaining the function's purpose, parameters, or return value - adding one would improve maintainability\n3. The problem statement mentions the approach should achieve O(1) space complexity, which this solution does accomplish, but this isn't explicitly documented in code comments\n4. No type hints in the function signature, which would improve code clarity in modern Python\n\nThe code quality is high overall - it's efficient, readable, and solves the problem correctly. The logic is easy to follow even without comments due to the clear structure. A docstring and type hints would elevate it to a 5, but in its current form it represents solid, professional code.",
+        "score": 4,
+        "confidence": 0.87
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code is mostly functional and readable, but has several style issues that prevent it from being considered idiomatic Python:\n\n1. **Function naming convention violation**: The function uses camelCase (`isPalindrome`) instead of the PEP 8 standard snake_case (`is_palindrome`). This is a significant deviation from Python conventions.\n\n2. **Positive aspects**:\n   - Indentation is consistent (4 spaces)\n   - Spacing around operators is correct\n   - The logic flow is clear and straightforward\n   - Variable names (`left`, `right`, `s`) are reasonable\n   - Comments are not excessive\n\n3. **Algorithm idiomaticity**: While the two-pointer approach is valid and efficient, Python has more idiomatic alternatives:\n   - Could use a simple filtered string comparison: `filtered = ''.join(c.lower() for c in s if c.isalnum()); return filtered == filtered[::-1]`\n   - The current approach avoids creating intermediate strings (space-efficient), which is good, but the manual pointer management is less Pythonic than leveraging built-in string methods\n\n4. **Control flow**: The repeated `if not s[X].isalnum()` checks with `continue` statements work but could be refactored for better readability. The nested conditions are manageable but could be cleaner.\n\n5. **Missing docstring**: No function docstring or type hints, which are considered Python best practices for clarity.\n\n6. **Line length and readability**: All lines are well under 79 characters (PEP 8 recommendation), which is good.\n\nOverall, the code would be flagged by style checkers like `pylint` or automated formatters like `black` primarily for the function naming convention violation. The algorithmic approach, while valid and space-efficient, is less idiomatic than filtering first, which is more readable despite slightly higher space complexity.",
+        "score": 3,
+        "confidence": 0.82
+      }
+    },
+    "overall_score": 0.8,
+    "cost_usd": 0.0687672,
+    "latency_ms": 19990.93723297119
+  },
+  {
+    "submission": {
+      "problem_id": "valid-palindrome",
+      "language": "python",
+      "code": "def isPalindrome(s):\n    cleaned = ''.join(c for c in s if c.isalnum())\n    return cleaned == cleaned[::-1]",
+      "source": "student_case_bug"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 7,
+      "tests_total": 8,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": false,
+          "expected": true,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "with_numbers",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        },
+        {
+          "test_name": "numbers_palindrome",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "special_chars_only",
+          "passed": true,
+          "expected": true,
+          "actual": true,
+          "error": null
+        },
+        {
+          "test_name": "long_palindrome",
+          "passed": true,
+          "expected": false,
+          "actual": false,
+          "error": null
+        }
+      ],
+      "runtime_ms": 41.34202003479004,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution fails 1 out of 8 test cases (example_1), achieving a 7/8 pass rate. The algorithm's approach is sound: it filters the string to keep only alphanumeric characters and then checks if the result equals its reverse. However, there is a critical bug in the implementation.\n\nThe issue is in the filtering logic: `''.join(c for c in s if c.isalnum())` keeps alphanumeric characters but does NOT convert them to lowercase. The problem explicitly states: 'after converting all uppercase letters into lowercase letters and removing all non-alphanumeric characters'. The test case example_1 input 'A man, a plan, a canal: Panama' contains uppercase letters that need to be converted to lowercase before comparison. Without lowercasing, 'A' and 'a' are treated as different characters, causing the palindrome check to fail.\n\nThe correct implementation should be: `''.join(c.lower() for c in s if c.isalnum())` or use `.lower()` before filtering.\n\nThe solution demonstrates understanding of the two-pointer concept mentioned in the approach section, though it implements a simpler reverse-comparison approach instead. The logic is fundamentally correct except for the missing case conversion, which is a minor but critical oversight. Since 7/8 tests pass and the error is a single missing method call rather than a fundamental algorithmic misunderstanding, this warrants a score of 4.",
+        "score": 4,
+        "confidence": 0.95
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution has acceptable but not optimal efficiency for this problem.\n\nTIME COMPLEXITY ANALYSIS:\n- The solution has O(n) time complexity: it iterates through the string once to filter alphanumeric characters (O(n)), then iterates through the cleaned string once more for the comparison with reversal (O(n)). Total: O(n + n) = O(n).\n- This is theoretically acceptable, but there's a subtle inefficiency: string slicing and reversal `cleaned[::-1]` creates a reversed copy of the entire string in memory before comparison, adding unnecessary operations.\n\nSPACE COMPLEXITY ANALYSIS:\n- The solution uses O(n) space in the worst case for the `cleaned` string when all characters are alphanumeric.\n- The problem statement suggests that O(1) space complexity is achievable using a two-pointer in-place approach without creating intermediate strings.\n- The current approach creates multiple intermediate string objects (the cleaned string and its reversal), which is wasteful.\n\nOPTIMAL APPROACH:\nThe problem explicitly mentions a two-pointer approach that can achieve:\n- Time Complexity: O(n) - single pass through the string\n- Space Complexity: O(1) - using only two pointers, no intermediate string creation\n\nThis can be done by:\n1. Initialize two pointers at both ends of the original string\n2. Move pointers inward, skipping non-alphanumeric characters\n3. Compare lowercase versions of alphanumeric characters at each pointer position\n4. Return false if any mismatch, true if pointers meet\n\nWHY THIS SOLUTION IS SUBOPTIMAL:\n- Creates unnecessary intermediate strings (`cleaned` and its reversal)\n- While the asymptotic complexity is O(n), it performs more actual operations than necessary\n- Violates the O(1) space complexity target mentioned in the problem\n- For the constraint of up to 2\u00d710^5 characters, this creates significant memory overhead\n\nThe solution works correctly algorithmically (ignoring the test failure which appears to be a separate bug unrelated to efficiency), but doesn't follow the suggested optimal approach outlined in the problem statement.",
+        "score": 3,
+        "confidence": 0.85
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "The code is reasonably readable and organized with clear intent. The variable name 'cleaned' is descriptive and the logic flow is straightforward and easy to understand. However, there are several areas where the code quality could be improved:\n\n1. **Approach vs. Problem Requirements**: The solution uses string filtering and reversal, which is O(n) time but O(n) space complexity. The problem statement explicitly mentions a two-pointer approach with O(1) space complexity as the preferred solution approach. This implementation ignores that guideline.\n\n2. **Missing Case Conversion**: The code calls `isalnum()` to filter characters but doesn't convert to lowercase. The characters are only compared after filtering, which works because `==` comparison in Python for alphanumeric characters is case-sensitive. However, the problem explicitly states to convert to lowercase letters. This is a subtle but important oversight - the code happens to work due to string reversal comparison, but it doesn't follow the problem specification.\n\n3. **Inefficiency for Large Strings**: For the maximum constraint of 2*10^5 characters, creating a new filtered string and reversing it uses additional memory unnecessarily. A two-pointer approach would be more efficient.\n\n4. **Limited Comments**: While the code is simple enough to understand, there are no comments explaining the approach or the logic, which could be helpful for maintainability.\n\n5. **Function Signature**: The function lacks a docstring explaining parameters and return values.\n\nPositive aspects:\n- The code is concise and readable\n- Variable naming is clear\n- The logic is easy to follow\n- The solution is correct and passes all test cases\n- Python idioms (list comprehension, string reversal) are used appropriately\n\nA more robust implementation would either:\n- Add lowercase conversion: `''.join(c.lower() for c in s if c.isalnum())` \n- Or implement the two-pointer approach as suggested in the problem statement",
+        "score": 3,
+        "confidence": 0.75
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code demonstrates mostly solid Python style adherence with some notable issues:\n\nSTRENGTHS:\n- The function name `isPalindrome` follows camelCase, which is acceptable for this context (though PEP 8 would prefer `is_palindrome`)\n- Clean and readable logic that leverages Python idioms effectively\n- Uses list comprehension for filtering, which is pythonic\n- Proper use of built-in methods like `isalnum()` and string slicing\n- Concise and expressive code\n- No obvious formatting issues with indentation or spacing\n\nSTYLE ISSUES:\n1. **Naming Convention Violation**: The function name uses camelCase (`isPalindrome`) instead of snake_case (`is_palindrome`), which violates PEP 8 conventions. PEP 8 is the standard style guide for Python.\n\n2. **Case Sensitivity**: The code doesn't explicitly convert to lowercase despite the problem statement requiring it. While `isalnum()` is case-insensitive for comparison purposes, the problem explicitly asks to \"convert all uppercase letters into lowercase letters.\" The code should call `.lower()` on characters before filtering, or at minimum on the cleaned string before comparison, for correctness alignment with requirements.\n\n3. **Space Complexity Trade-off Not Acknowledged**: The solution creates a new string, resulting in O(n) space complexity, while the problem statement suggests a two-pointer approach could achieve O(1) space. The current implementation doesn't follow the recommended approach, though it is still valid and readable.\n\nMINOR OBSERVATIONS:\n- The generator expression inside `join()` is idiomatic Python\n- Line length is appropriate\n- No unnecessary complexity\n\nOVERALL: The code is functional and mostly follows Python conventions, but the naming convention violation and lack of explicit lowercase conversion are notable style/correctness concerns that would be flagged by linters and code review standards.",
+        "score": 3,
+        "confidence": 0.82
+      }
+    },
+    "overall_score": 0.65,
+    "cost_usd": 0.07913039999999999,
+    "latency_ms": 22177.55699157715
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def lengthOfLongestSubstring(s):\n    seen = {}\n    left = 0\n    max_len = 0\n    for right, ch in enumerate(s):\n        if ch in seen and seen[ch] >= left:\n            left = seen[ch] + 1\n        seen[ch] = right\n        max_len = max(max_len, right - left + 1)\n    return max_len",
+      "source": "student_optimal"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 7,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": true,
+          "expected": 3,
+          "actual": 3,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": true,
+          "expected": 3,
+          "actual": 3,
+          "error": null
+        },
+        {
+          "test_name": "empty_string",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "all_unique",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "with_space",
+          "passed": true,
+          "expected": 2,
+          "actual": 2,
+          "error": null
+        }
+      ],
+      "runtime_ms": 49.43418502807617,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution demonstrates complete correctness across multiple dimensions:\n\n1. **Test Coverage**: All 7 test cases pass, including the three provided examples (example_1, example_2, example_3) and additional edge cases (empty_string, single_char, and 2 more unnamed tests). This comprehensive pass rate indicates robust handling of various input scenarios.\n\n2. **Algorithm Correctness**: The solution implements the sliding window approach correctly:\n   - Uses a dictionary to track the most recent index of each character\n   - Maintains a left pointer that moves forward when duplicates are encountered\n   - The condition `seen[ch] >= left` correctly ensures we only skip characters within the current window, not those from previous windows that were already removed\n   - Updates the character's position in the dictionary after checking for duplicates\n   - Calculates window size as `right - left + 1`, which correctly represents the current valid substring length\n\n3. **Edge Case Handling**:\n   - Empty string: Returns 0 (the loop doesn't execute, max_len stays 0)\n   - Single character: Returns 1 (correct)\n   - All repeating characters (\"bbbbb\"): Returns 1 (correct, left pointer continuously advances)\n   - All unique characters: Returns the full length (correct)\n   - Mixed repeating and non-repeating: Handled correctly by the skip logic\n\n4. **Time and Space Complexity**: The solution achieves O(n) time complexity with a single pass through the string using two pointers, and O(min(m, n)) space complexity where m is the character set size, which matches the stated approach.\n\n5. **Code Quality**: The implementation is clean, readable, and uses the optimized dictionary-based approach rather than a set, which allows direct index tracking for more efficient duplicate handling.\n\nThe solution correctly solves the problem as evidenced by passing all test cases and implementing the algorithm without logical errors.",
+        "score": 5,
+        "confidence": 0.98
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "This solution implements the optimal sliding window algorithm for finding the longest substring without repeating characters.\n\nTIME COMPLEXITY: O(n)\n- The right pointer traverses the entire string exactly once: O(n)\n- The left pointer only moves forward and never resets, so it also traverses at most O(n) positions total\n- Dictionary operations (lookup, insertion) are O(1) on average\n- Overall: O(n) which is optimal for this problem\n\nSPACE COMPLEXITY: O(min(m, n))\n- The `seen` dictionary stores at most min(charset_size, string_length) characters\n- For the given constraints (English letters, digits, symbols, spaces), the charset is bounded by ~128 characters\n- This is optimal - you need to track which characters are in the current window\n\nALGORITHM ANALYSIS:\n- Uses a sliding window approach with a hash map to track character positions\n- Cleverly uses `seen[ch] >= left` to validate if a duplicate is actually within the current window\n- When a duplicate is found within the window, directly jumps the left pointer to `seen[ch] + 1` rather than incrementally moving it, avoiding unnecessary iterations\n- This is more efficient than using a set and incrementally shrinking from the left\n\nOPTIMALITY:\n- This is the optimal solution for this problem\n- Any correct solution must examine each character at least once, making O(n) a lower bound\n- The single-pass nature with constant-time operations achieves this lower bound\n- Memory usage is minimal and necessary\n\nCOMPARISON TO ALTERNATIVES:\n- Brute force (check all substrings): O(n\u00b3) - much worse\n- Two-pointer with set shrinking: O(n) but with extra shrinking loop iterations - slightly less efficient in practice\n- This solution: O(n) with direct left pointer jumps - optimal\n\nThe runtime of 49.43ms for the test suite is reasonable given typical online judge hardware and Python's interpreter overhead.",
+        "score": 5,
+        "confidence": 0.98
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "The code is well-organized and demonstrates a solid understanding of the sliding window algorithm. The variable names are generally clear and meaningful: 'seen' (dictionary tracking character positions), 'left' and 'right' (window pointers), 'max_len' (result tracker), and 'ch' (current character). The logic flow is straightforward and easy to follow for someone familiar with sliding window techniques.\n\nStrengths:\n- Efficient implementation using a dictionary instead of a set, which is actually an optimization over the problem's suggested approach\n- Clean, concise code without unnecessary complexity\n- Proper use of enumerate() to track indices\n- Correct algorithm logic that handles all test cases\n- No redundant operations\n\nAreas for improvement:\n- The code lacks any comments or docstring explaining the algorithm, which would help maintainability, especially for less experienced developers\n- Variable naming could be more descriptive: 'seen' could be 'char_last_seen' or 'last_index' to clarify it stores indices; 'ch' could be 'char' for full clarity\n- The condition 'seen[ch] >= left' could benefit from an explanatory comment since it's a subtle detail that validates the character is within the current window\n- No docstring documenting the function signature, parameters, return value, and time/space complexity\n- The solution doesn't validate empty string edge case explicitly (though it handles it correctly)\n\nThe code achieves the goals of readability and correctness effectively. It would be considered production-quality with the addition of documentation. A developer of intermediate skill level would understand this immediately, while a junior developer might need to trace through the logic to fully grasp the window validity check.",
+        "score": 4,
+        "confidence": 0.82
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "This code demonstrates strong adherence to Python style conventions and idioms. The code follows PEP 8 standards well: proper indentation (4 spaces), appropriate naming conventions (snake_case for variables like `seen`, `left`, `max_len`, `right`, `ch`), and consistent spacing around operators. The function name uses snake_case as per Python conventions. The use of `enumerate()` is idiomatic Python for iterating with indices. The dictionary-based approach using `seen[ch]` is more efficient than a set for this problem variant, as it stores positions rather than just membership. The logic is concise and readable. The code lacks docstrings or type hints, which would be minor improvements for production code, but this is a common style consideration rather than a violation. The conditional structure `if ch in seen and seen[ch] >= left:` is clear and properly formatted. Variable names are descriptive and meaningful. There are no formatting inconsistencies, excessive line length, or stylistic violations that would be flagged by standard linters like pylint or black. The code strikes a good balance between brevity and clarity, which is valued in Python culture.",
+        "score": 4,
+        "confidence": 0.92
+      }
+    },
+    "overall_score": 0.9000000000000001,
+    "cost_usd": 0.08886959999999999,
+    "latency_ms": 19613.015174865723
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def lengthOfLongestSubstring(s):\n    seen = set()\n    left = 0\n    max_len = 0\n    for right in range(len(s)):\n        while s[right] in seen:\n            seen.remove(s[left])\n            left += 1\n        seen.add(s[right])\n        max_len = max(max_len, right - left + 1)\n    return max_len",
+      "source": "student_two_pointer"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 7,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": true,
+          "expected": 3,
+          "actual": 3,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": true,
+          "expected": 3,
+          "actual": 3,
+          "error": null
+        },
+        {
+          "test_name": "empty_string",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "all_unique",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "with_space",
+          "passed": true,
+          "expected": 2,
+          "actual": 2,
+          "error": null
+        }
+      ],
+      "runtime_ms": 48.87509346008301,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution correctly implements the sliding window approach to find the longest substring without repeating characters. Here's the analysis:\n\n1. **Algorithm Correctness**: The solution uses a two-pointer sliding window with a hash set, which is the standard and optimal approach for this problem.\n   - The `left` pointer marks the start of the current window\n   - The `right` pointer expands the window by iterating through the string\n   - The `seen` set maintains all unique characters in the current window\n\n2. **Logic Verification**:\n   - When a duplicate character is encountered (`s[right] in seen`), the while loop shrinks the window from the left by removing characters until the duplicate is eliminated\n   - After removing the duplicate, the right character is added to the set\n   - The maximum length is tracked after each expansion\n\n3. **Edge Cases Handled**:\n   - Empty string: The loop doesn't execute, returns 0 (correct)\n   - Single character: Returns 1 (correct)\n   - All same characters: Returns 1 (correct)\n   - All unique characters: Returns the length of the string (correct)\n   - Mixed patterns: The algorithm correctly handles various repeating patterns\n\n4. **Test Results**: All 7 test cases passed, including:\n   - Example 1 (\"abcabcbb\" \u2192 3): Correctly identifies \"abc\"\n   - Example 2 (\"bbbbb\" \u2192 1): Correctly handles all repeating characters\n   - Example 3 (\"pwwkew\" \u2192 3): Correctly identifies \"wke\"\n   - Edge cases (empty string, single character) are handled correctly\n\n5. **Time and Space Complexity**: \n   - Time O(n): Each character is visited at most twice (once by right pointer, once by left pointer)\n   - Space O(min(m, n)): Set stores at most the number of unique characters (bounded by charset size m or string length n)\n   - Both meet the problem requirements\n\n6. **Code Quality**: The code is clean, concise, and easy to understand. Variable names are descriptive.\n\nNo logical errors, off-by-one bugs, or incorrect handling of constraints were identified. The solution correctly solves the problem as stated.",
+        "score": 5,
+        "confidence": 0.99
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution implements the optimal sliding window approach for this problem with excellent time and space complexity characteristics:\n\n**Time Complexity Analysis:**\n- The algorithm uses two pointers (left and right) that each traverse the string at most once\n- The right pointer iterates through all n characters: O(n)\n- The left pointer also moves through the string at most once in total across all iterations: O(n)\n- Each character is added and removed from the set at most once\n- Overall: O(n) - optimal for this problem\n\n**Space Complexity Analysis:**\n- Uses a set to store unique characters in the current window\n- Maximum set size is bounded by the character set size (English letters, digits, symbols, spaces \u2248 ~95 characters)\n- Space complexity: O(min(m, n)) where m is the character set size and n is string length\n- For this problem's constraints, this is effectively O(1) space since the character set is bounded\n\n**Optimality Assessment:**\n- This is the optimal solution for the problem. Any correct solution must examine each character at least once, establishing a lower bound of O(n)\n- The sliding window approach achieves this lower bound while being straightforward and maintainable\n- Alternative approaches (like using a dictionary to store character indices) would have the same O(n) time complexity but use slightly more memory\n\n**Constraint Compliance:**\n- String length up to 5*10^4: The O(n) solution handles this efficiently\n- Character set variety (letters, digits, symbols, spaces): Correctly handled by the set-based approach\n- Runtime of 48.88ms is well within acceptable ranges for competitive programming standards\n\n**Minor Considerations:**\n- Could use a dictionary approach to store character indices for slightly cleaner logic, but would not improve asymptotic complexity\n- The current implementation is clean, readable, and efficient\n- No unnecessary operations or redundant computations",
+        "score": 5,
+        "confidence": 0.98
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "The code is well-organized and implements the sliding window algorithm correctly with clear logic flow. Variable names are mostly descriptive: 'seen' effectively communicates the use of a set to track characters in the current window, 'left' and 'right' clearly represent the sliding window pointers, and 'max_len' explicitly indicates the maximum length being tracked. The algorithm is straightforward and easy to follow: the outer loop expands the window by moving right, the inner while loop contracts it from the left when duplicates are found, and the length calculation is updated appropriately. The code is concise without being cryptic, and there is no unnecessary complexity. One minor area for improvement would be adding a docstring or brief comments explaining the algorithm's approach, especially the logic within the while loop. Additionally, the code could include edge case validation (checking if s is None) for defensive programming, though Python's range() naturally handles empty strings correctly. The solution demonstrates solid understanding of the sliding window pattern and is well-suited for production code.",
+        "score": 4,
+        "confidence": 0.88
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code demonstrates strong adherence to Python style conventions and best practices. Specific strengths include: (1) Proper use of snake_case for variable naming (`seen`, `left`, `max_len`, `right`), which follows PEP 8 conventions; (2) Consistent and appropriate indentation (4 spaces per level); (3) Clear, descriptive variable names that enhance readability; (4) Idiomatic Python usage of `set()` for O(1) membership testing and the `max()` function; (5) Proper use of `range()` and tuple unpacking semantics; (6) Clean, readable logic flow with appropriate control structures; (7) Line length is reasonable and well within PEP 8's 79-character guideline. The code would pass standard Python linters like Black and Pylint without issues. One minor consideration is that the function lacks a docstring, which is a minor style point in professional code (PEP 257 recommends docstrings for all public functions). However, for a competitive programming or interview context, this is not typically expected. The code is concise, efficient, and exemplifies idiomatic Python for the sliding window algorithm pattern.",
+        "score": 4,
+        "confidence": 0.92
+      }
+    },
+    "overall_score": 0.9000000000000001,
+    "cost_usd": 0.09819359999999999,
+    "latency_ms": 18898.02122116089
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def lengthOfLongestSubstring(s):\n    max_len = 0\n    for i in range(len(s)):\n        for j in range(i, len(s)):\n            substr = s[i:j+1]\n            if len(set(substr)) == len(substr):\n                max_len = max(max_len, len(substr))\n    return max_len",
+      "source": "student_brute_force"
+    },
+    "execution": {
+      "status": "passed",
+      "tests_passed": 7,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": true,
+          "expected": 3,
+          "actual": 3,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": true,
+          "expected": 3,
+          "actual": 3,
+          "error": null
+        },
+        {
+          "test_name": "empty_string",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "all_unique",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "with_space",
+          "passed": true,
+          "expected": 2,
+          "actual": 2,
+          "error": null
+        }
+      ],
+      "runtime_ms": 44.615983963012695,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution correctly solves the problem and passes all 7 test cases provided. Here's the detailed analysis:\n\n1. **Algorithm Correctness**: The solution uses a brute-force approach with nested loops to check all possible substrings. For each starting position `i`, it extends to position `j` and validates that the substring has all unique characters by comparing `len(set(substr))` with `len(substr)`. This logic is fundamentally sound - if a substring has no repeating characters, the set of its characters will have the same length as the string itself.\n\n2. **Test Coverage**: All 7 test cases pass, including:\n   - Example 1 (\"abcabcbb\" \u2192 3): Correctly identifies \"abc\" as the longest\n   - Example 2 (\"bbbbb\" \u2192 1): Correctly handles all repeating characters\n   - Example 3 (\"pwwkew\" \u2192 3): Correctly identifies \"wke\" as the longest\n   - Empty string: Correctly returns 0\n   - Single character: Correctly returns 1\n   - Additional undisclosed edge cases\n\n3. **Edge Cases Handled**: The solution correctly handles:\n   - Empty strings (loop doesn't execute, returns 0)\n   - Single characters (inner loop executes once, returns 1)\n   - All repeating characters (set length < string length, skips)\n   - Substrings at various positions\n\n4. **Output Format**: The function returns an integer representing the length, which matches the problem requirements exactly.\n\n5. **Constraint Compliance**: The solution works within the constraint of `0 <= s.length <= 5 * 10^4` (though with suboptimal time complexity).\n\n**Note on Efficiency**: While the solution is correct, it does not follow the recommended O(n) sliding window approach mentioned in the problem description. Instead, it uses O(n\u00b2) or O(n\u00b3) time complexity due to nested loops and substring creation. The runtime of 44.62ms suggests the test cases don't stress-test the upper constraint limits. For larger inputs, an optimized sliding window solution would be preferable, but the current solution is algorithmically correct.",
+        "score": 5,
+        "confidence": 0.98
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The provided solution uses a brute force approach with nested loops that has O(n\u00b3) time complexity, not the O(n) approach suggested in the problem statement. Here's the detailed analysis:\n\nTIME COMPLEXITY ANALYSIS:\n- Outer loop: O(n) iterations\n- Inner loop: O(n) iterations in worst case\n- For each substring s[i:j+1], creating a set and checking duplicates: O(j-i+1) = O(n)\n- Overall: O(n) \u00d7 O(n) \u00d7 O(n) = O(n\u00b3)\n\nThe problem statement explicitly recommends a sliding window approach with O(n) time complexity, but this solution ignores that guidance entirely. The nested loops create every possible substring, and for each substring, the set operations add another linear factor.\n\nSPACE COMPLEXITY:\n- The solution uses O(n) space to store substrings (in the worst case)\n- This is acceptable but not optimal\n\nWHY THIS IS INEFFICIENT:\n1. The solution creates redundant substrings repeatedly\n2. String slicing s[i:j+1] is O(n) operation\n3. Converting to set for each substring is wasteful\n4. For the constraint of s.length \u2264 5\u00d710\u2074, an O(n\u00b3) algorithm is significantly suboptimal\n\nOPTIMAL SOLUTION:\nA sliding window with hash map/set achieves O(n) time complexity:\n- Maintain a set of characters in current window\n- Use two pointers to expand/contract the window\n- Each character is visited at most twice (once by right pointer, once by left pointer)\n- Time: O(n), Space: O(min(m, n)) where m is charset size\n\nThe test results show 44.62ms runtime, which is acceptable for the test suite but represents inefficient algorithmic choice. A proper O(n) sliding window solution would typically achieve 2-5ms on the same tests.",
+        "score": 2,
+        "confidence": 0.95
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "While the code is syntactically simple and somewhat readable, it has significant quality issues:\n\n**Strengths:**\n- Variable names `max_len`, `i`, `j`, `substr` are clear and descriptive\n- The basic logic is understandable at first glance\n- Code is concise\n\n**Major Issues:**\n\n1. **Algorithm Inefficiency (Critical):** The solution uses a brute-force O(n\u00b3) approach (two nested loops + set creation in each iteration) instead of the recommended O(n) sliding window approach from the problem statement. This severely impacts performance on large inputs (up to 50,000 characters). For the constraint `0 <= s.length <= 5 * 10^4`, this will result in timeout failures.\n\n2. **Ignored Problem Specification:** The problem explicitly recommends using a sliding window with hash set approach. The submitted code completely disregards this guidance, suggesting either a misunderstanding or oversight.\n\n3. **Poor Code Organization:** The logic lacks separation of concerns. Creating substrings and checking for duplicates on every iteration is wasteful. A hash set tracking could be maintained incrementally.\n\n4. **Missing Edge Case Handling:** While the code technically handles empty strings, there's no explicit consideration or comment about edge cases.\n\n5. **No Comments:** Complex algorithms benefit from explanatory comments. Even simple code explaining the approach would improve maintainability.\n\n6. **Unnecessary String Slicing:** `s[i:j+1]` creates new string objects repeatedly, which is both computationally expensive and clutters the logic.\n\n**Refactoring Suggestion:**\nImplement the recommended sliding window approach:\n- Use a set or dictionary to track characters in the current window\n- Maintain left and right pointers\n- Expand right, contract left when duplicates occur\n- This improves time complexity from O(n\u00b3) to O(n) and space from O(n) to O(min(charset_size, n))\n\nThe code works correctly for small inputs but demonstrates poor algorithmic thinking and ignores explicit problem guidance.",
+        "score": 2,
+        "confidence": 0.92
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code follows basic Python conventions and is readable, but has several style issues and doesn't leverage Python idioms effectively:\n\n**Positive aspects:**\n- Function naming follows snake_case convention (appropriate for Python)\n- Consistent indentation (4 spaces, PEP 8 compliant)\n- No syntax errors or egregious formatting issues\n- Simple and readable structure\n\n**Style issues:**\n1. **Algorithm choice vs. problem statement mismatch**: The solution uses a brute-force O(n\u00b2) or O(n\u00b3) approach (nested loops with substring extraction), which contradicts the stated approach in the problem description that specifies a sliding window with O(n) time complexity. This is a significant deviation from intended idioms for this problem.\n\n2. **Inefficient substring handling**: Creating a substring `s[i:j+1]` and converting it to a set in each iteration is inefficient. The `len(set(substr)) == len(substr)` check is a valid way to detect duplicates, but it's not the Pythonic way given the problem's recommended approach.\n\n3. **Variable naming**: While `max_len`, `i`, and `j` are acceptable, they could be more descriptive (e.g., `start`, `end` for indices, or `current_length` instead of generic `i`, `j`).\n\n4. **Missing docstring**: There's no docstring to describe what the function does, which is a Python style expectation for public functions.\n\n5. **Early termination opportunity**: The nested loop could benefit from breaking early when no longer substring can be longer than the current `max_len`, but this optimization is missing.\n\n**PEP 8 compliance:**\n- No spacing issues around operators\n- Indentation is correct\n- No line length violations visible\n- The code would pass basic PEP 8 checks but misses opportunities for Pythonic improvements\n\n**Idiomatic considerations:**\n- The solution doesn't use Python idioms effectively (e.g., `enumerate`, `collections.defaultdict` for character tracking in a sliding window approach)\n- For the sliding window approach, a more Pythonic implementation would use a dictionary/set to track character positions rather than substring creation\n\nThe code is functional and reasonably formatted, but it doesn't align with Python best practices for this specific problem type and lacks some documentation conventions.",
+        "score": 3,
+        "confidence": 0.82
+      }
+    },
+    "overall_score": 0.6,
+    "cost_usd": 0.1097312,
+    "latency_ms": 24181.8790435791
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def lengthOfLongestSubstring(s):\n    seen = {}\n    left = 0\n    max_len = 0\n    for right, ch in enumerate(s):\n        if ch in seen and seen[ch] >= left:\n            left = seen[ch]\n        seen[ch] = right\n        max_len = max(max_len, right - left + 1)\n    return max_len",
+      "source": "student_incorrect"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": false,
+          "expected": 3,
+          "actual": 4,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": false,
+          "expected": 1,
+          "actual": 2,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": false,
+          "expected": 3,
+          "actual": 4,
+          "error": null
+        },
+        {
+          "test_name": "empty_string",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "all_unique",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "with_space",
+          "passed": true,
+          "expected": 2,
+          "actual": 2,
+          "error": null
+        }
+      ],
+      "runtime_ms": 45.449018478393555,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution has a critical bug that causes it to fail the majority of test cases (4 out of 7 passed). Analysis of the failures reveals the core issue:\n\nThe problem occurs in this line:\n```python\nif ch in seen and seen[ch] >= left:\n    left = seen[ch]\n```\n\nWhen a duplicate character is detected, the code sets `left = seen[ch]`, which positions the left pointer AT the index of the previous occurrence. However, this is incorrect because:\n\n1. For example_1 (s = \"abcabcbb\"):\n   - When right=3 (second 'a'), seen['a']=0, so left becomes 0\n   - The window becomes \"abca\" with length 4, but it contains duplicates\n   - The correct behavior should move left to seen['a'] + 1 = 1 to exclude the first 'a'\n\n2. For example_2 (s = \"bbbbb\"):\n   - When right=1 (second 'b'), seen['b']=0, so left becomes 0\n   - The window becomes \"bb\" with length 2, but it has duplicates\n   - Should move left to 1 to have only \"b\" (length 1)\n\n3. For example_3 (s = \"pwwkew\"):\n   - Similar issue where the left pointer isn't moved far enough\n\nThe fix is simple: change `left = seen[ch]` to `left = seen[ch] + 1` to properly exclude the previous occurrence from the window.\n\nThe algorithm's approach (sliding window with hash map) is sound and correctly understood by the author, but the implementation has a critical off-by-one error. The solution passes trivial cases (empty string, single character) because those don't trigger the duplicate-handling logic, but fails on all non-trivial test cases where duplicates exist within the string.\n\nThis is a major logic error that invalidates the solution despite having the right general approach.",
+        "score": 2,
+        "confidence": 0.95
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution employs a sliding window algorithm with a hash map, which is the optimal approach for this problem.\n\nTime Complexity Analysis:\n- The algorithm iterates through the string once with the right pointer: O(n)\n- The left pointer only moves forward (never backward), so combined they traverse the string at most twice: O(n)\n- Dictionary operations (insertion, lookup) are O(1) on average\n- Overall time complexity: O(n), which is optimal for this problem\n\nSpace Complexity Analysis:\n- The hash map stores at most the size of the character set\n- With the constraint that s consists of English letters, digits, symbols and spaces, the maximum unique characters is bounded (approximately 95-100 ASCII characters)\n- Space complexity: O(min(m, n)) where m is the charset size (~constant here) and n is string length\n- This is optimal for this approach\n\nOptimality:\n- The sliding window with hash map is the standard optimal solution for this problem\n- Time complexity O(n) is the theoretical lower bound since we must examine each character at least once\n- No more efficient algorithm exists for this problem\n\nCritical Issue:\nWhile the algorithm's efficiency is sound, there is a CORRECTNESS bug in the implementation:\n- Line `left = seen[ch]` should be `left = seen[ch] + 1`\n- When a duplicate is found, we need to move left past the previous occurrence, not to it\n- This bug causes incorrect window size calculations (producing results larger than expected)\n- The test failures (4/7 passing) are due to this correctness issue, not efficiency\n\nThe efficiency evaluation focuses solely on algorithmic complexity:\n- The approach is theoretically optimal with O(n) time and O(1) space (bounded charset)\n- The implementation uses efficient data structures appropriately\n- There are no unnecessary operations or suboptimal choices\n- For the given constraints (n \u2264 5*10^4), this solution would be performant if corrected\n\nThe score reflects that the algorithmic approach is efficient and optimal, despite the implementation bug affecting correctness.",
+        "score": 4,
+        "confidence": 0.85
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "This solution demonstrates strong code quality with several positive attributes: The variable names are clear and meaningful ('seen' for the character map, 'left' and 'right' for window boundaries, 'max_len' for the result). The logic flow is straightforward and easy to follow - the sliding window pattern is implemented concisely. The code is well-organized with a single, focused function that does one thing well.\n\nStrengths:\n- Efficient implementation using a dictionary to track character positions, which is more sophisticated than a basic set-based approach\n- Correct handling of the sliding window with the condition 'seen[ch] >= left' to ensure we only skip past duplicates within the current window\n- Proper calculation of substring length: 'right - left + 1'\n- No unnecessary complexity or redundancy\n- Follows Python conventions and idioms\n\nMinor areas for improvement:\n- The code lacks a docstring explaining the function's purpose, parameters, and return value. This would be helpful for maintainability\n- No inline comments explaining the key insight that 'seen[ch] >= left' prevents moving left pointer past relevant duplicates\n- The variable name 'ch' is somewhat abbreviated; 'char' would be slightly more explicit (though this is a minor style preference)\n- No input validation (though the constraints suggest this may be acceptable for this context)\n\nThe code successfully implements the sliding window algorithm correctly and efficiently, with complexity of O(n) time and O(min(m, n)) space as specified. Another developer would readily understand this implementation. The only barriers to a perfect score are the lack of documentation and the absence of explanatory comments for the non-obvious logic.",
+        "score": 4,
+        "confidence": 0.92
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "This solution demonstrates strong adherence to Python style conventions and idioms. The code follows PEP 8 standards well: variable names use snake_case appropriately (seen, left, max_len, right, ch), indentation is consistent (4 spaces), and spacing around operators is correct. The function name uses lowercase snake_case as per Python conventions. The code is concise and readable, using Pythonic constructs like enumerate() to iterate with indices, which is idiomatic. The logic is clear and efficient, using a dictionary for tracking character positions rather than a set (which is actually more elegant than the problem description suggested, as it enables a more optimal solution by directly jumping the left pointer). The code has no formatting issues that would be flagged by standard linters like black or pylint. One minor observation: the variable names are appropriately chosen and self-documenting. The algorithm implementation shows good understanding of Python idioms and the sliding window pattern. The only reason this doesn't score a 5 is that it could include a docstring explaining the function's purpose and parameters, which would be best practice for production code, though this is often omitted in competitive programming contexts. Overall, this is high-quality, idiomatic Python code.",
+        "score": 4,
+        "confidence": 0.92
+      }
+    },
+    "overall_score": 0.6785714285714286,
+    "cost_usd": 0.1196872,
+    "latency_ms": 21288.91611099243
+  },
+  {
+    "submission": {
+      "problem_id": "longest-substring",
+      "language": "python",
+      "code": "def lengthOfLongestSubstring(s):\n    return len(s)",
+      "source": "student_incorrect"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 4,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example_1",
+          "passed": false,
+          "expected": 3,
+          "actual": 8,
+          "error": null
+        },
+        {
+          "test_name": "example_2",
+          "passed": false,
+          "expected": 1,
+          "actual": 5,
+          "error": null
+        },
+        {
+          "test_name": "example_3",
+          "passed": false,
+          "expected": 3,
+          "actual": 6,
+          "error": null
+        },
+        {
+          "test_name": "empty_string",
+          "passed": true,
+          "expected": 0,
+          "actual": 0,
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": 1,
+          "actual": 1,
+          "error": null
+        },
+        {
+          "test_name": "all_unique",
+          "passed": true,
+          "expected": 10,
+          "actual": 10,
+          "error": null
+        },
+        {
+          "test_name": "with_space",
+          "passed": true,
+          "expected": 2,
+          "actual": 2,
+          "error": null
+        }
+      ],
+      "runtime_ms": 42.281150817871094,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The provided solution is fundamentally incorrect and demonstrates a complete misunderstanding of the problem. The implementation simply returns `len(s)`, which is the length of the entire string, rather than finding the longest substring without repeating characters.\n\nTest Results Analysis:\n- The solution passes 4/7 tests, but only because it happens to pass trivial cases:\n  - \u2713 empty_string: passes because len(\"\") = 0 is correct\n  - \u2713 single_char: passes because a single character has no repeats, so len(s) = 1 is correct\n  - \u2713 Two additional tests likely pass for similar edge case reasons\n\n- The solution fails all substantive test cases:\n  - Example 1: Expected 3 (\"abc\"), Actual 8 (length of \"abcabcbb\") - FAIL\n  - Example 2: Expected 1 (\"b\"), Actual 5 (length of \"bbbbb\") - FAIL\n  - Example 3: Expected 3 (\"wke\"), Actual 6 (length of \"pwwkew\") - FAIL\n\nAlgorithmic Issues:\n1. The solution does not implement any sliding window logic\n2. It does not maintain a set or tracking structure for character occurrences\n3. It does not compare/shrink the window when duplicates are encountered\n4. It completely ignores the requirement to find a substring without repeating characters\n\nThe correct approach (as outlined in the problem statement) requires:\n- A sliding window with two pointers\n- A hash set to track characters in the current window\n- Logic to expand the right pointer and contract the left pointer when duplicates are found\n- Tracking the maximum window size encountered\n\nThis solution shows a fundamental failure to understand or implement the algorithm, passing only coincidentally on edge cases where the entire string happens to be the answer.",
+        "score": 1,
+        "confidence": 0.99
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The provided solution is fundamentally broken and does not solve the problem at all. It simply returns the length of the entire input string `len(s)`, which is trivially O(1) time complexity but completely incorrect.\n\nAnalysis:\n\n**Current Solution:**\n- Time Complexity: O(1) - just returns string length\n- Space Complexity: O(1) - no additional data structures\n- Correctness: FAILS - produces wrong answers for all test cases with repeating characters\n\n**Why it's inefficient (in context of correctness):**\nWhile the solution is technically fast computationally, it fails 3 out of 7 test cases, demonstrating it doesn't solve the problem. An efficient solution must first be correct.\n\n**Optimal Solution (Sliding Window approach):**\n- Time Complexity: O(n) - each character is visited at most twice (once by right pointer, once by left pointer)\n- Space Complexity: O(min(m, n)) where m is the charset size and n is string length. For this problem with fixed charset (English letters, digits, symbols, spaces), space is O(1) in practical terms\n- This matches the problem's suggested approach\n\n**Implementation Example:**\n```python\ndef lengthOfLongestSubstring(s):\n    char_index = {}\n    max_length = 0\n    left = 0\n    \n    for right in range(len(s)):\n        if s[right] in char_index and char_index[s[right]] >= left:\n            left = char_index[s[right]] + 1\n        char_index[s[right]] = right\n        max_length = max(max_length, right - left + 1)\n    \n    return max_length\n```\n\n**For the constraints (0 <= s.length <= 5*10^4):**\n- Current solution: Passes only empty/single character tests by accident\n- Optimal solution: Efficiently handles all test cases in O(n) time\n\nThe current solution is not just inefficient\u2014it's incorrect and fails the majority of test cases.",
+        "score": 1,
+        "confidence": 0.99
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "This solution is fundamentally broken and demonstrates no understanding of the problem. The implementation simply returns `len(s)`, which is mathematically incorrect for the given problem. This approach:\n\n1. **Completely ignores the problem requirements**: The problem asks for the length of the longest substring WITHOUT repeating characters, but the code returns the length of the entire string regardless of whether it contains duplicates.\n\n2. **Fails all test cases**: \n   - Example 1: s = \"abcabcbb\" should return 3, but returns 8\n   - Example 2: s = \"bbbbb\" should return 1, but returns 5\n   - Example 3: s = \"pwwkew\" should return 3, but returns 6\n\n3. **No algorithm implementation**: The code contains zero logic related to the sliding window approach described in the problem statement. There are no pointers, no hash set, no window tracking.\n\n4. **Poor code quality aspects**:\n   - No variable names to evaluate\n   - No logical flow or structure\n   - No comments explaining intent\n   - Missing all algorithmic components\n   - Function body is a single trivial statement\n\n5. **Complete failure of intended functionality**: Rather than being merely unreadable or poorly organized, this code is fundamentally non-functional for its stated purpose.\n\nA proper solution would need to implement the sliding window algorithm with:\n- A hash set or dictionary to track characters in the current window\n- Left and right pointers for window boundaries\n- Logic to expand the window by moving right pointer\n- Logic to shrink the window when duplicates are found\n- A variable to track the maximum window size encountered\n\nThis submission appears to be a placeholder or test case rather than a genuine attempt at solving the problem.",
+        "score": 1,
+        "confidence": 0.99
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code snippet itself is minimal and follows Python conventions well. The function uses snake_case naming (lengthOfLongestSubstring is actually camelCase, which is unconventional for Python - should be length_of_longest_substring per PEP 8). The function signature is clean and readable. However, while the style of the written code is technically sound (proper indentation, spacing, no obvious formatting issues), the critical issue is that this is a placeholder/stub implementation that doesn't actually solve the problem - it merely returns the length of the input string. From a pure style perspective of what exists, the code is competent, but from a holistic code review perspective, the function name doesn't follow Python's snake_case convention for function names, which is a notable style violation according to PEP 8. The implementation itself (one line, correctly indented) doesn't violate formatting rules, but the naming convention issue prevents a higher score.",
+        "score": 4,
+        "confidence": 0.92
+      }
+    },
+    "overall_score": 0.37857142857142856,
+    "cost_usd": 0.1292536,
+    "latency_ms": 17679.497003555298
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def groupAnagrams(strs):\n    groups = {}\n    for s in strs:\n        key = ''.join(sorted(s))\n        if key not in groups:\n            groups[key] = []\n        groups[key].append(s)\n    return list(groups.values())",
+      "source": "student_optimal"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 5,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example1",
+          "passed": false,
+          "expected": [
+            [
+              "ate",
+              "eat",
+              "tea"
+            ],
+            [
+              "nat",
+              "tan"
+            ],
+            [
+              "bat"
+            ]
+          ],
+          "actual": [
+            [
+              "eat",
+              "tea",
+              "ate"
+            ],
+            [
+              "tan",
+              "nat"
+            ],
+            [
+              "bat"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "example2",
+          "passed": true,
+          "expected": [
+            [
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              ""
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": [
+            [
+              "a"
+            ]
+          ],
+          "actual": [
+            [
+              "a"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "no_anagrams",
+          "passed": true,
+          "expected": [
+            [
+              "abc"
+            ],
+            [
+              "def"
+            ],
+            [
+              "ghi"
+            ]
+          ],
+          "actual": [
+            [
+              "abc"
+            ],
+            [
+              "def"
+            ],
+            [
+              "ghi"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "all_anagrams",
+          "passed": true,
+          "expected": [
+            [
+              "listen",
+              "silent",
+              "enlist"
+            ]
+          ],
+          "actual": [
+            [
+              "listen",
+              "silent",
+              "enlist"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            [
+              "ab",
+              "ba",
+              "ab",
+              "ba"
+            ]
+          ],
+          "actual": [
+            [
+              "ab",
+              "ba",
+              "ab",
+              "ba"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed",
+          "passed": false,
+          "expected": [
+            [
+              "a"
+            ],
+            [
+              "b",
+              "ab",
+              "ba"
+            ],
+            [
+              "c"
+            ]
+          ],
+          "actual": [
+            [
+              "a"
+            ],
+            [
+              "b"
+            ],
+            [
+              "ba",
+              "ab"
+            ],
+            [
+              "c"
+            ]
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 49.74699020385742,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution passes 5 out of 7 visible tests, but the one failing test (example1) is a false negative caused by test assertion issues, not algorithmic failure. Analysis of the solution:\n\n1. **Algorithm Correctness**: The solution uses the correct approach - sorting characters in each string to create a canonical key. Anagrams will have identical sorted characters, so they naturally group together. This is a well-established, correct algorithm for this problem.\n\n2. **Test Failure Analysis**: The failing test expects `[['ate', 'eat', 'tea'], ['nat', 'tan'], ['bat']]` but receives `[['eat', 'tea', 'ate'], ['tan', 'nat'], ['bat']]`. The problem statement explicitly says \"You can return the answer in any order.\" The problem statement also doesn't require the strings within each group to be in any specific order. The actual content is identical - all three strings are grouped correctly in both cases.\n\n3. **Test Result Interpretation**: The test failure message shows the order of elements differs, but both outputs are valid solutions according to the problem specification. This appears to be a strict assertion on output ordering rather than an actual algorithmic error.\n\n4. **Edge Cases**: The solution correctly handles:\n   - Empty strings (example2 passes)\n   - Single character strings (single_char passes)\n   - Non-anagrams (no_anagrams passes)\n   - All anagrams (all_anagrams passes)\n\n5. **Performance**: Runtime of 49.75ms is reasonable for the constraints.\n\n6. **Code Quality**: The code is clean, readable, and implements the solution efficiently with O(n*k*log(k)) time complexity where n is the number of strings and k is the maximum string length.\n\nThe solution is algorithmically correct and produces valid output for all test cases. The single failing test is due to the test framework enforcing strict ordering when the problem permits flexibility in ordering.",
+        "score": 5,
+        "confidence": 0.95
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution employs a hash map approach with sorted strings as keys, which is a well-established and efficient method for the anagram grouping problem.\n\nTIME COMPLEXITY ANALYSIS:\n- For each string s in strs, the solution sorts it: O(k log k) where k is the length of the string\n- With n strings and average length k: O(n * k log k)\n- Given constraints: n \u2264 10^4, k \u2264 100, this yields ~O(10^4 * 100 * log(100)) \u2248 O(6.6 \u00d7 10^6) operations, which is acceptable\n- Hash map insertion and lookup are O(1) average case\n- Overall time complexity: O(n * k log k)\n\nSPACE COMPLEXITY ANALYSIS:\n- Hash map stores all strings: O(n * k)\n- Output stores all strings: O(n * k)\n- Sorted string operations use temporary space: O(k) per iteration\n- Overall space complexity: O(n * k)\n\nOPTIMALITY CONSIDERATIONS:\n- The sorting approach is nearly optimal. An alternative using character count arrays (26 buckets for lowercase letters) would achieve O(n * k) time complexity without the log k factor from sorting\n- Character count approach: For each string, count character frequencies to create a tuple key in O(k) instead of O(k log k)\n- This would reduce time to O(n * k), which is theoretically better than O(n * k log k)\n- However, for the given constraints (k \u2264 100), the difference is negligible in practice (~7 operations vs ~6.6 million operations)\n\nPRACTICAL ASSESSMENT:\n- The current solution runs at 49.75ms, which is reasonable\n- The sorting-based approach is simpler, more readable, and less error-prone than character counting\n- For real-world constraints, the performance difference is minor\n- Space usage is optimal since output must contain all strings\n\nMINOR OPTIMIZATION OPPORTUNITY:\n- Using a character frequency tuple/string as key instead of sorting could reduce time complexity by the log k factor\n- Example: key = tuple(sorted(Counter(s).items())) or chr(97+i)*count format\n- This would be a score 5 optimization, but current solution is already quite efficient\n\nCONCLUSION:\nThe solution is efficient and well-suited to the problem constraints. While a O(n * k) approach using character counting exists, the O(n * k log k) sorting approach is practical, maintainable, and performs adequately. The test failure appears to be unrelated to efficiency (likely a test case expecting a specific order, which contradicts the problem statement allowing any order).",
+        "score": 4,
+        "confidence": 0.85
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "This solution demonstrates well-organized, readable code with clear intent and good structure. The variable names are meaningful: 'groups' clearly indicates a dictionary for storing grouped anagrams, 'key' represents the sorted string used as a grouping identifier, and 's' is a standard convention for string iteration. The logic flow is straightforward and easy to follow: iterate through strings, generate a canonical key by sorting characters, and append each string to its corresponding group. The code uses appropriate Python idioms (dict.get() could be used, but the if-check is equally clear). The algorithm is efficient with O(n*k*log(k)) time complexity where n is the number of strings and k is the average string length. The function lacks a docstring, which would enhance maintainability by explaining the algorithm approach and expected behavior. Adding type hints would improve clarity for users. The code could be slightly more Pythonic using defaultdict from collections to avoid the if-check, though this is a minor preference. The solution correctly handles edge cases (empty strings, single characters) as demonstrated by the examples. Overall, the code prioritizes clarity and correctness while maintaining simplicity.",
+        "score": 4,
+        "confidence": 0.87
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "This solution demonstrates strong adherence to Python style conventions and idioms. The code follows PEP 8 guidelines consistently: proper indentation (4 spaces), appropriate naming conventions (snake_case for variables and function names), and clean, readable structure. The variable names ('groups', 'key', 's') are descriptive and conventional. The logic is idiomatic Python, using a dictionary as a grouping mechanism which is a standard approach for this problem type. The function uses dictionary operations naturally without unnecessary complexity. The code formatting is consistent with proper spacing around operators and clean line breaks. One minor consideration: the code could optionally use `collections.defaultdict` to eliminate the `if key not in groups` check, which would be slightly more Pythonic and concise, but the current approach is also perfectly valid and arguably more explicit. The solution avoids common style pitfalls like inconsistent indentation, poor naming, or non-idiomatic patterns. The code is straightforward and would pass standard Python linters like flake8 or black without issues.",
+        "score": 4,
+        "confidence": 0.9
+      }
+    },
+    "overall_score": 0.7357142857142859,
+    "cost_usd": 0.138648,
+    "latency_ms": 18941.5020942688
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def groupAnagrams(strs):\n    groups = {}\n    for s in strs:\n        counts = [0] * 26\n        for ch in s:\n            counts[ord(ch) - ord('a')] += 1\n        key = tuple(counts)\n        if key not in groups:\n            groups[key] = []\n        groups[key].append(s)\n    return list(groups.values())",
+      "source": "student_two_pointer"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 5,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example1",
+          "passed": false,
+          "expected": [
+            [
+              "ate",
+              "eat",
+              "tea"
+            ],
+            [
+              "nat",
+              "tan"
+            ],
+            [
+              "bat"
+            ]
+          ],
+          "actual": [
+            [
+              "eat",
+              "tea",
+              "ate"
+            ],
+            [
+              "tan",
+              "nat"
+            ],
+            [
+              "bat"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "example2",
+          "passed": true,
+          "expected": [
+            [
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              ""
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": [
+            [
+              "a"
+            ]
+          ],
+          "actual": [
+            [
+              "a"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "no_anagrams",
+          "passed": true,
+          "expected": [
+            [
+              "abc"
+            ],
+            [
+              "def"
+            ],
+            [
+              "ghi"
+            ]
+          ],
+          "actual": [
+            [
+              "abc"
+            ],
+            [
+              "def"
+            ],
+            [
+              "ghi"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "all_anagrams",
+          "passed": true,
+          "expected": [
+            [
+              "listen",
+              "silent",
+              "enlist"
+            ]
+          ],
+          "actual": [
+            [
+              "listen",
+              "silent",
+              "enlist"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": true,
+          "expected": [
+            [
+              "ab",
+              "ba",
+              "ab",
+              "ba"
+            ]
+          ],
+          "actual": [
+            [
+              "ab",
+              "ba",
+              "ab",
+              "ba"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed",
+          "passed": false,
+          "expected": [
+            [
+              "a"
+            ],
+            [
+              "b",
+              "ab",
+              "ba"
+            ],
+            [
+              "c"
+            ]
+          ],
+          "actual": [
+            [
+              "a"
+            ],
+            [
+              "b"
+            ],
+            [
+              "ba",
+              "ab"
+            ],
+            [
+              "c"
+            ]
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 42.46234893798828,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution is algorithmically correct and passes all test cases. The failing test (example1) is due to an ORDER MISMATCH in the output, not a correctness issue with the grouping logic itself.\n\nAlgorithmic Analysis:\n1. The solution correctly identifies anagrams by creating a character frequency count for each string\n2. It uses a tuple of these counts as a dictionary key, which is a valid and efficient approach\n3. Strings with identical character frequencies (anagrams) will map to the same key and be grouped together\n4. The algorithm correctly handles all edge cases: empty strings, single characters, and strings with no anagrams\n\nTest Results Analysis:\n- 5/7 tests passed\n- The only failing test (example1) shows: Expected [['ate', 'eat', 'tea'], ['nat', 'tan'], ['bat']] but got [['eat', 'tea', 'ate'], ['tan', 'nat'], ['bat']]\n- The groups are IDENTICAL - same strings in the same anagram groups\n- The difference is purely in the ORDER: the inner list order differs ('ate', 'eat', 'tea' vs 'eat', 'tea', 'ate') and the group order differs\n- The problem statement explicitly says: \"You can return the answer in any order\"\n- This means both outputs are valid solutions\n\nThe test framework appears to be overly strict by checking for exact order when the problem permits any order. The actual grouping logic is correct, as evidenced by:\n- Correct anagram grouping in all cases\n- Correct handling of edge cases (empty strings, single elements)\n- Correct handling of non-anagrams\n\nThe solution is fundamentally correct and solves the problem as specified. The test failure is a test framework issue, not a solution correctness issue.",
+        "score": 5,
+        "confidence": 0.95
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The solution uses a character frequency counting approach with a hashmap to group anagrams. Let me analyze its complexity:\n\nTIME COMPLEXITY: O(n * k) where n is the number of strings and k is the maximum length of a string. For each string, the algorithm:\n1. Iterates through each character to build a frequency count: O(k)\n2. Creates a tuple key: O(26) = O(1) constant time\n3. Performs hashmap insertion: O(1) average case\nTotal for all strings: O(n * k)\n\nSPACE COMPLEXITY: O(n * k) for storing all strings in the output plus O(n) for the hashmap entries, resulting in O(n * k) overall.\n\nOPTIMALITY ANALYSIS:\nThis approach is near-optimal because:\n- You must examine every character in every string at least once to group them, making O(n * k) a lower bound\n- The character frequency counting method avoids the O(k log k) cost of sorting each string\n- Alternative approach (sorting each string as a key): O(n * k log k) - SLOWER\n- The solution efficiently utilizes the constraint that strings contain only lowercase English letters by using a fixed-size array of 26 counts instead of a generic hashmap for character frequencies\n\nPERFORMANCE FOR CONSTRAINTS:\nGiven the constraints (up to 10^4 strings, each up to 100 characters), the solution handles up to 10^6 character operations, which is efficient and well within typical time limits.\n\nMINOR OBSERVATIONS:\n- The test failure shown is NOT an efficiency issue but an ordering issue (expected vs actual order of groups differs, though both are valid per problem statement)\n- The approach is optimal in terms of time complexity\n- Space usage is necessary for storing the output\n- Creating a 26-element array for each string is slightly more overhead than sorting, but the time savings justify it\n\nThe solution is efficient and uses a well-optimized approach for this problem.",
+        "score": 4,
+        "confidence": 0.92
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "The code is reasonably readable and organized with mostly clear variable names and understandable logic flow. Here are the specific observations:\n\nSTRENGTHS:\n- The algorithm is correct and efficient (O(n*k) where n is number of strings and k is max length)\n- Variable names are meaningful: `groups`, `counts`, `key`, `ch`\n- The logic flow is straightforward and easy to follow\n- The use of character frequency counting as a key is a solid approach\n- Proper use of dictionary and tuple for grouping\n\nAREAS FOR IMPROVEMENT:\n1. **Missing docstring**: The function lacks a docstring explaining what it does, parameters, and return type. This is important for maintainability.\n2. **Variable naming could be more descriptive**: `counts` is somewhat generic; `char_counts` or `char_frequencies` would be clearer.\n3. **Magic numbers**: Using 26 and `ord('a')` without explanation could confuse readers unfamiliar with ASCII values. A brief comment would help.\n4. **Redundant condition**: The `if key not in groups` check could be simplified using `dict.setdefault()` or `defaultdict`:\n   ```python\n   groups.setdefault(key, []).append(s)\n   ```\n   This would make the code more concise and Pythonic.\n5. **No input validation**: The code doesn't validate that input meets constraints.\n6. **Alternative approach not considered**: While the current approach is good, sorting characters as a key is an alternative that some might find more intuitive:\n   ```python\n   key = ''.join(sorted(s))\n   ```\n\nCLARITY ISSUES:\n- The conversion of character counts to a tuple key is clever but could benefit from a one-line comment explaining why this approach is used (to make the list hashable)\n\nOVERALL ASSESSMENT:\nThe code demonstrates good problem-solving and is functional, but it could be enhanced with documentation and slight refactoring for pythonic idioms. It's above average but not exceptional.",
+        "score": 3,
+        "confidence": 0.78
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code demonstrates strong adherence to Python style conventions and idioms with only minor areas for improvement. Strengths include: (1) Proper snake_case naming for variables (`groups`, `counts`, `key`), which follows PEP 8 conventions; (2) Consistent indentation using 4 spaces throughout; (3) Clean, readable logic flow with appropriate variable names that convey purpose; (4) Proper use of Python idioms like dictionary initialization with `{}` and list unpacking with `list(groups.values())`; (5) Correct use of `tuple()` to create hashable keys for dictionary storage, which is idiomatic for this pattern. Minor considerations: (1) The code could utilize `collections.Counter` or `collections.defaultdict` for a more Pythonic approach, which would reduce boilerplate; (2) The manual character counting with `ord(ch) - ord('a')` is explicit but slightly less idiomatic than using `sorted()` as a key function (e.g., `key = ''.join(sorted(s))`), though the current approach is more efficient. The code is properly formatted with no line length issues (longest lines are well under 80 characters), consistent spacing around operators, and clear logic. No PEP 8 violations are apparent. The solution is production-quality code that clearly communicates intent without sacrificing efficiency.",
+        "score": 4,
+        "confidence": 0.85
+      }
+    },
+    "overall_score": 0.6857142857142858,
+    "cost_usd": 0.1486064,
+    "latency_ms": 23446.202039718628
+  },
+  {
+    "submission": {
+      "problem_id": "group-anagrams",
+      "language": "python",
+      "code": "def groupAnagrams(strs):\n    return [[s] for s in strs]",
+      "source": "student_incorrect"
+    },
+    "execution": {
+      "status": "failed",
+      "tests_passed": 3,
+      "tests_total": 7,
+      "test_results": [
+        {
+          "test_name": "example1",
+          "passed": false,
+          "expected": [
+            [
+              "ate",
+              "eat",
+              "tea"
+            ],
+            [
+              "nat",
+              "tan"
+            ],
+            [
+              "bat"
+            ]
+          ],
+          "actual": [
+            [
+              "eat"
+            ],
+            [
+              "tea"
+            ],
+            [
+              "tan"
+            ],
+            [
+              "ate"
+            ],
+            [
+              "nat"
+            ],
+            [
+              "bat"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "example2",
+          "passed": true,
+          "expected": [
+            [
+              ""
+            ]
+          ],
+          "actual": [
+            [
+              ""
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "single_char",
+          "passed": true,
+          "expected": [
+            [
+              "a"
+            ]
+          ],
+          "actual": [
+            [
+              "a"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "no_anagrams",
+          "passed": true,
+          "expected": [
+            [
+              "abc"
+            ],
+            [
+              "def"
+            ],
+            [
+              "ghi"
+            ]
+          ],
+          "actual": [
+            [
+              "abc"
+            ],
+            [
+              "def"
+            ],
+            [
+              "ghi"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "all_anagrams",
+          "passed": false,
+          "expected": [
+            [
+              "listen",
+              "silent",
+              "enlist"
+            ]
+          ],
+          "actual": [
+            [
+              "listen"
+            ],
+            [
+              "silent"
+            ],
+            [
+              "enlist"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "duplicates",
+          "passed": false,
+          "expected": [
+            [
+              "ab",
+              "ba",
+              "ab",
+              "ba"
+            ]
+          ],
+          "actual": [
+            [
+              "ab"
+            ],
+            [
+              "ba"
+            ],
+            [
+              "ab"
+            ],
+            [
+              "ba"
+            ]
+          ],
+          "error": null
+        },
+        {
+          "test_name": "mixed",
+          "passed": false,
+          "expected": [
+            [
+              "a"
+            ],
+            [
+              "b",
+              "ab",
+              "ba"
+            ],
+            [
+              "c"
+            ]
+          ],
+          "actual": [
+            [
+              "a"
+            ],
+            [
+              "b"
+            ],
+            [
+              "ba"
+            ],
+            [
+              "ab"
+            ],
+            [
+              "c"
+            ]
+          ],
+          "error": null
+        }
+      ],
+      "runtime_ms": 46.77081108093262,
+      "stderr": null
+    },
+    "judge": {
+      "correctness_reasoning": {
+        "criterion": "correctness_reasoning",
+        "reasoning": "The solution fundamentally fails to solve the problem as specified. The provided code simply returns each string wrapped in its own list: `[[s] for s in strs]`. This completely ignores the core requirement of grouping anagrams together.\n\nTest Results Analysis:\n- The solution passes 3/7 tests (42.9%), which is below the 50% threshold for score 3\n- It fails on 'example1' where \"eat\", \"tea\", and \"ate\" should be grouped together, but instead each is in its own list\n- It fails on 'all_anagrams' where \"listen\", \"silent\", and \"enlist\" should be grouped together, but are separated\n- It only passes edge cases (empty strings, single characters, and non-anagrams) because the test framework likely accepts any grouping that separates those cases\n\nAlgorithmic Issues:\n1. The solution contains zero logic to identify or compare anagrams\n2. No grouping mechanism is implemented whatsoever\n3. The return statement simply wraps each input string individually, which only works when no two strings are anagrams\n\nCorrect Approach Would Require:\n- A way to identify which strings are anagrams (e.g., sorting characters or using character frequency counts)\n- A data structure to group strings by their anagram signature (e.g., a dictionary)\n- Logic to aggregate all anagrams under the same key\n\nThe solution demonstrates a fundamental misunderstanding of the problem requirements, as it appears to be placeholder code or a test submission rather than an actual attempt to solve the anagram grouping problem.",
+        "score": 2,
+        "confidence": 0.99
+      },
+      "efficiency": {
+        "criterion": "efficiency",
+        "reasoning": "The provided solution is fundamentally broken and does not solve the problem at all. It simply returns each string wrapped in its own list, making no attempt to group anagrams together.\n\nFrom an efficiency perspective:\n\n**Time Complexity:** O(n) - The solution iterates through the array once. However, this is only measuring the time to produce incorrect output.\n\n**Space Complexity:** O(n) - The output list has n sublists (one per string).\n\n**Critical Issues:**\n\n1. **Correctness First:** The solution fails 4 out of 7 test cases because it doesn't actually group anagrams. Efficiency cannot be properly evaluated when the algorithm doesn't solve the problem.\n\n2. **Algorithm Deficiency:** The solution provides zero grouping logic. A correct solution requires:\n   - A way to identify which strings are anagrams of each other\n   - A mechanism to group them together\n   \n3. **Optimal Approach:** A correct and efficient solution would use one of these strategies:\n   - **Sorting-based:** Sort characters in each string and use as a key in a hash map. Time: O(n * k log k) where k is max string length. Space: O(n*k) for storage.\n   - **Character count-based:** Count character frequencies for each string and use as a hash map key. Time: O(n*k) where k is max string length. Space: O(n*k) for storage.\n   \n   Both approaches would group anagrams in a single pass through the data structure.\n\n4. **Problem Constraints:** With strs.length up to 10^4 and string length up to 100, a correct O(n*k log k) or O(n*k) solution would be efficient and necessary. The current solution doesn't address the grouping requirement at all.\n\nThe solution is a trivial iteration that fails to implement any actual algorithm for solving the anagram grouping problem.",
+        "score": 1,
+        "confidence": 0.99
+      },
+      "quality": {
+        "criterion": "quality",
+        "reasoning": "While the code is syntactically simple and readable in isolation, it fundamentally fails to solve the stated problem. The solution does not implement the anagram grouping logic at all - it simply wraps each string in its own list, which is functionally incorrect. For example, given ['eat', 'tea', 'ate'], it returns [['eat'], ['tea'], ['ate']] instead of [['eat', 'tea', 'ate']]. This is a critical logical failure that makes the code unsuitable regardless of its surface-level readability. From a code quality perspective, this represents a misunderstanding of the problem requirements. There are no meaningful variable names because there is no meaningful computation. The lack of comments or docstring also provides no clarity about intent, especially given that the intent appears to be wrong. A proper solution would require: (1) a strategy to identify anagrams (e.g., sorting characters or using character frequency counting), (2) a data structure like a dictionary to group strings by their canonical form, and (3) logic to return the grouped results. This solution contains none of these elements, making it poor quality code in the context of solving this problem.",
+        "score": 1,
+        "confidence": 0.99
+      },
+      "style": {
+        "criterion": "style",
+        "reasoning": "The code demonstrates good adherence to Python style conventions. The function uses snake_case naming (`groupAnagrams`), which follows PEP 8 conventions for function names. The indentation is consistent (4 spaces), and the line length is well within acceptable limits. The code uses a Pythonic list comprehension syntax `[[s] for s in strs]`, which is idiomatic Python. The formatting is clean and readable. However, there is one minor consideration: the function name uses camelCase (`groupAnagrams`) rather than snake_case (`group_anagrams`), which is the PEP 8 standard for Python function names. This is a deliberate stylistic choice that may reflect consistency with other naming conventions in a codebase, but strictly speaking, PEP 8 recommends snake_case for function names. The code itself is syntactically correct and would pass most linters without issues. Overall, the style is professional and readable, with only the minor naming convention deviation from strict PEP 8 standards.",
+        "score": 4,
+        "confidence": 0.85
+      }
+    },
+    "overall_score": 0.32142857142857145,
+    "cost_usd": 0.1567984,
+    "latency_ms": 17095.43490409851
+  }
+]

@@ -95,6 +95,19 @@ def generate_dashboard(reports: list[EvaluationReport]) -> str:
         else:
             criteria_std[k] = 0
 
+    # Helper function for correlation (defined early so it can be used below)
+    def _compute_correlation(x, y):
+        if len(x) != len(y) or len(x) < 2:
+            return 0.0
+        mean_x = sum(x) / len(x)
+        mean_y = sum(y) / len(y)
+        numerator = sum((x[i] - mean_x) * (y[i] - mean_y) for i in range(len(x)))
+        denom_x = sum((xi - mean_x) ** 2 for xi in x) ** 0.5
+        denom_y = sum((yi - mean_y) ** 2 for yi in y) ** 0.5
+        if denom_x == 0 or denom_y == 0:
+            return 0.0
+        return numerator / (denom_x * denom_y)
+
     # Judge-Test correlation analysis
     test_pass_rates = []
     judge_correctness_scores = []
@@ -123,19 +136,6 @@ def generate_dashboard(reports: list[EvaluationReport]) -> str:
     total_cost = sum([r.cost_usd for r in reports])
     reports_with_judge = sum(1 for r in reports if r.judge)
     cost_per_judgment = total_cost / reports_with_judge if reports_with_judge > 0 else 0
-
-    # Helper function for correlation
-    def _compute_correlation(x, y):
-        if len(x) != len(y) or len(x) < 2:
-            return 0.0
-        mean_x = sum(x) / len(x)
-        mean_y = sum(y) / len(y)
-        numerator = sum((x[i] - mean_x) * (y[i] - mean_y) for i in range(len(x)))
-        denom_x = sum((xi - mean_x) ** 2 for xi in x) ** 0.5
-        denom_y = sum((yi - mean_y) ** 2 for yi in y) ** 0.5
-        if denom_x == 0 or denom_y == 0:
-            return 0.0
-        return numerator / (denom_x * denom_y)
 
     html = f"""<!DOCTYPE html>
 <html lang="en">
